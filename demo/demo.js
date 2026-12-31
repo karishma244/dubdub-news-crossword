@@ -2,7 +2,7 @@
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const h=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={sports_fan:'Sports',entertainment_fan:'Entertainment',current_affairs_fan:'Current affairs'};
-const specialty={sports_fan:'sports',entertainment_fan:'entertainment',current_affairs_fan:'politics, business aur tech'};
+const specialty={sports_fan:'sports',entertainment_fan:'entertainment',current_affairs_fan:'politics, business and technology'};
 const limits={sports_fan:3,entertainment_fan:4,current_affairs_fan:6};
 let data,puzzle,selected,replayStep=0,polling;
 function coords(word){return Array.from({length:word.answer.length},(_,i)=>[word.row-1+(word.direction==='down'?i:0),word.col-1+(word.direction==='across'?i:0)]);}
@@ -15,11 +15,11 @@ function board(){
  $('#clues').innerHTML=puzzle.words.map(w=>`<div class="clue" role="button" tabindex="0" data-id="${h(w.id)}"><b>${h(w.id)}</b><div><p>${h(w.clue)}</p><span>${h(w.topic.replace('_',' '))} · ${w.answer.length} letters · ${h(w.direction)}</span></div></div>`).join('');
  $$('.clue').forEach(e=>{const choose=()=>pick(puzzle.words.find(w=>w.id===e.dataset.id));e.onclick=choose;e.onkeydown=event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();choose();}};});
  $$('#grid input').forEach(input=>{input.onfocus=()=>{const r=Number(input.dataset.r),c=Number(input.dataset.c);if(!selected||!coords(selected).some(p=>p[0]===r&&p[1]===c))pick(puzzle.words.find(w=>coords(w).some(p=>p[0]===r&&p[1]===c)),false);};input.oninput=()=>{input.value=input.value.toUpperCase().replace(/[^A-Z]/g,'').slice(-1);input.parentElement.classList.remove('correct','incorrect');if(input.value&&selected){const cells=coords(selected),i=cells.findIndex(p=>p[0]===Number(input.dataset.r)&&p[1]===Number(input.dataset.c));if(i+1<cells.length)inputAt(...cells[i+1]).focus();}};});
- $('#feedback').textContent='Kisi clue par click karo, phir grid mein letters type karo.';replayStep=0;replay();
+ $('#feedback').textContent='Select a clue, then type its answer into the highlighted cells.';replayStep=0;replay();
 }
 function replay(){
  const persona=$('#persona').value,play=puzzle.plays.find(p=>p.persona===persona),attempts=play.attempts.slice(0,replayStep);
- $('#personanote').textContent=`${labels[persona]} fan ${specialty[persona]} ki full stories aur baaki topics ki sirf headlines padhta hai. ${limits[persona]} consecutive misses par give up. Har puzzle par fresh start.`;
+ $('#personanote').textContent=`The ${labels[persona].toLowerCase()} fan reads full ${specialty[persona]} stories and only headlines for other topics. It gives up after ${limits[persona]} consecutive misses and starts fresh for every puzzle.`;
  let solved=0;$('#attempts').innerHTML=attempts.map((a,i)=>{const w=puzzle.words.find(w=>w.id===a.word),correct=a.guess===w.answer;if(correct)solved++;return `<div class="attempt ${correct?'':'wrong'}"><span>Attempt ${i+1} · ${h(a.word)}</span><b>${h(a.guess||'(blank)')}</b><span class="verdict">${correct?'Correct':'Miss'}</span></div>`;}).join('');
  $('#score').textContent=`${solved}/8 solved · ${attempts.length}/${play.attempts.length} attempts shown${replayStep>=play.attempts.length?(play.gave_up?' · Gave up':' · Finished'):''}`;$('#next').disabled=replayStep>=play.attempts.length;
 }
@@ -33,7 +33,7 @@ async function status(){const r=await fetch('/api/status'),j=await r.json();$('#
 async function job(kind){try{const r=await fetch('/api/'+kind,{method:'POST',headers:{'X-Demo-Token':$('meta[name="demo-token"]').content}}),j=await r.json();if(!r.ok){$('#console').textContent=j.error||'A job is already running.';return;}await status();if(!polling)polling=setInterval(()=>status().catch(console.error),1000);}catch(e){$('#console').textContent=String(e);}}
 $$('.tab').forEach(b=>b.onclick=()=>{$$('.tab').forEach(x=>x.classList.toggle('active',x===b));$$('.panel').forEach(p=>p.hidden=p.id!==b.dataset.panel);});
 $('#day').onchange=board;$('#persona').onchange=()=>{replayStep=0;replay();};$('#next').onclick=()=>{replayStep++;replay();};$('#all').onclick=()=>{replayStep=99;replay();};$('#replayreset').onclick=()=>{replayStep=0;replay();};
-$('#reset').onclick=board;$('#reveal').onclick=()=>{puzzle.grid.forEach((row,r)=>[...row].forEach((ch,c)=>{if(ch!=='#')inputAt(r,c).value=ch;}));$('#feedback').textContent='Solution reveal ho gaya. Dobara try karne ke liye Reset karo.';};
-$('#check').onclick=()=>{let solved=0;puzzle.words.forEach(w=>{if(coords(w).map(([r,c])=>inputAt(r,c).value).join('')===w.answer)solved++;});puzzle.grid.forEach((row,r)=>[...row].forEach((ch,c)=>{if(ch!=='#'){const input=inputAt(r,c);input.parentElement.classList.toggle('correct',input.value===ch);input.parentElement.classList.toggle('incorrect',!!input.value&&input.value!==ch);}}));$('#feedback').textContent=`Tumne ${solved}/8 words solve kiye. Green = correct letter; peach = incorrect. Blank cells abhi unanswered hain.`;};
+$('#reset').onclick=board;$('#reveal').onclick=()=>{puzzle.grid.forEach((row,r)=>[...row].forEach((ch,c)=>{if(ch!=='#')inputAt(r,c).value=ch;}));$('#feedback').textContent='The solution is revealed. Select Reset to try the puzzle again.';};
+$('#check').onclick=()=>{let solved=0;puzzle.words.forEach(w=>{if(coords(w).map(([r,c])=>inputAt(r,c).value).join('')===w.answer)solved++;});puzzle.grid.forEach((row,r)=>[...row].forEach((ch,c)=>{if(ch!=='#'){const input=inputAt(r,c);input.parentElement.classList.toggle('correct',input.value===ch);input.parentElement.classList.toggle('incorrect',!!input.value&&input.value!==ch);}}));$('#feedback').textContent=`You solved ${solved}/8 words. Green letters are correct; peach letters are incorrect. Empty cells are unanswered.`;};
 $('#runtests').onclick=()=>job('test');$('#runengine').onclick=()=>job('run');
 fetch('/api/data').then(r=>r.json()).then(j=>{data=j;$('#day').innerHTML=data.puzzles.map((p,i)=>`<option value="${i}" ${i===2?'selected':''}>${h(p.news_date)}</option>`).join('');board();learn();}).catch(e=>{$('#feedback').textContent='Could not load demo: '+e;});

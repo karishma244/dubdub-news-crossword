@@ -4,8 +4,8 @@
 
 Project folder ke terminal mein `python demo.py --open` chalao. Browser mein http://127.0.0.1:8765 khulega.
 
-1. **Puzzle try karo:** default 30 December puzzle hai. `1D` clue ka answer `KIA` hai. Clue par click karke K, I, A type karo aur **Mera answer check karo** dabao. Baaki try karna ho toh **Reset**. **Answers dikhao** poora solution dikhata hai.
-2. **Player ne kaise solve kiya:** persona choose karo, **Agla attempt dekho** dabao. Sports fan ke correct aur empty guesses dekho; same puzzle entertainment fan ko different lagta hai kyunki usne different full stories padhi hain. Yeh existing actual guesses ka replay hai.
+1. **Puzzle try karo:** default 30 December puzzle hai. `1D` clue ka answer `KIA` hai. Clue par click karke K, I, A type karo aur **Check my answers** dabao. Baaki try karna ho toh **Reset**. **Reveal answers** poora solution dikhata hai.
+2. **Player ne kaise solve kiya:** persona choose karo, **Next attempt** dabao. Sports fan ke correct aur empty guesses dekho; same puzzle entertainment fan ko different lagta hai kyunki usne different full stories padhi hain. Yeh existing actual guesses ka replay hai.
 3. **Learning samjho:** five rows five training days hain. Har row mein teen solve scores. Round 2 mein current-affairs fan 8/8 tha: too easy. Later rounds 5–6 tak aaye. Table ke neeche unseen days ka initial vs trained comparison hai.
 4. **Locally test karo:** **Run tests** actual Python checks chalata hai. **Run all 5 rounds + final** poora process fresh chalata hai; output live aata hai. Ismein manual round editing nahi hoti. Roughly 1–3 minutes do.
 
