@@ -1,0 +1,10 @@
+.tools/
+.cache/
+__pycache__/
+*.pyc
+.env
+.venv/
+tmp/
+*.zip
+output/
+!output/.gitkeep

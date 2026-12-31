@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##D######",
+    "##U#P#C##",
+    "J#N#R#H##",
+    "AMERICAN#",
+    "C#S#N#L##",
+    "K#D#COACH",
+    "STATE#M##",
+    "O#Y#SWEET",
+    "N###S#T##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DUNESDAY",
+      "clue": "Forget ____, how about Pughsday.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.1065thearch.com/arch-music-news/the-year-in-entertainment-2026-movie-stars-had-their-moment/",
+        "published_date": "2026-12-28",
+        "title": "The Year in Entertainment 2026: Movie stars had their moment"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "PRINCESS",
+      "clue": "In Villeneuve’s film, she returns as ____ Irulan, the wife of Chalamet’s Paul Atreides.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.1065thearch.com/arch-music-news/the-year-in-entertainment-2026-movie-stars-had-their-moment/",
+        "published_date": "2026-12-28",
+        "title": "The Year in Entertainment 2026: Movie stars had their moment"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "CHALAMET",
+      "clue": "In Villeneuve’s film, she returns as Princess Irulan, the wife of ____’s Paul Atreides.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.1065thearch.com/arch-music-news/the-year-in-entertainment-2026-movie-stars-had-their-moment/",
+        "published_date": "2026-12-28",
+        "title": "The Year in Entertainment 2026: Movie stars had their moment"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "JACKSON",
+      "clue": "____ to consider kratom ban",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "AMERICAN",
+      "clue": "Cuban ____ celebrate U.S. strikes",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "COACH",
+      "clue": "USM hires new volleyball ____",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "STATE",
+      "clue": "No. 19 Ole Miss hosting Jackson ____ for first matchup since 2020",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "SWEET",
+      "clue": "He is a proven winner with great success at multiple stops in his career, including JUCO national championships and a Division 1 NCAA ____ Sixteen appearance.",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "4D",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "6A",
+          "guess": "COACH"
+        },
+        {
+          "word": "7A",
+          "guess": "STATE"
+        },
+        {
+          "word": "8A",
+          "guess": "SWEET"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "4D",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "2D",
+          "guess": "PRINCESS"
+        },
+        {
+          "word": "6A",
+          "guess": "COACH"
+        },
+        {
+          "word": "3D",
+          "guess": "CHALAMET"
+        },
+        {
+          "word": "1D",
+          "guess": "DUNESDAY"
+        },
+        {
+          "word": "7A",
+          "guess": "STATE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "4D",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "6A",
+          "guess": "COACH"
+        },
+        {
+          "word": "7A",
+          "guess": "STATE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

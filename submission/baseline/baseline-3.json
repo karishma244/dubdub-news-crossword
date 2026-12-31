@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "M#H######",
+    "I#Y#S#P##",
+    "SOUTHERN#",
+    "S#N#A#I##",
+    "##D#S#C##",
+    "#SACHDEV#",
+    "##I#W###O",
+    "###PATROL",
+    "####T###E"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "MISS",
+      "clue": "Ole ____ takes on USC Thursday in first-ever meeting",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "HYUNDAI",
+      "clue": "Fitch announces multi-state settlement with ____, Kia manufacturers",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "SHASHWAT",
+      "clue": "____ Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://radioandmusic.com/news-entertainment/shashwat-sachdev-praises-hans-zimmer-and-a-r-rahmans-ramayana-collaboration",
+        "published_date": "2026-12-30",
+        "title": "Shashwat Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "PRICE",
+      "clue": "Home ____ growth eases slightly",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SOUTHERN",
+      "clue": "____ California finished the regular season as the first team outside of the field in the College Football Playoff.",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "SACHDEV",
+      "clue": "Shashwat ____ praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://radioandmusic.com/news-entertainment/shashwat-sachdev-praises-hans-zimmer-and-a-r-rahmans-ramayana-collaboration",
+        "published_date": "2026-12-30",
+        "title": "Shashwat Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 7,
+      "col": 9,
+      "answer": "OLE",
+      "clue": "____ Miss takes on USC Thursday in first-ever meeting",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "PATROL",
+      "clue": "The Mississippi Highway ____’s New Year’s holiday enforcement period gets underway at 6 p.m.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HYUNDAI"
+        },
+        {
+          "word": "6A",
+          "guess": "SACHDEV"
+        },
+        {
+          "word": "5A",
+          "guess": "SOUTHERN"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3D",
+          "guess": "SHASHWAT"
+        },
+        {
+          "word": "1D",
+          "guess": "MISS"
+        },
+        {
+          "word": "7D",
+          "guess": "OLE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HYUNDAI"
+        },
+        {
+          "word": "6A",
+          "guess": "SACHDEV"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3D",
+          "guess": "SHASHWAT"
+        },
+        {
+          "word": "7D",
+          "guess": "OLE"
+        },
+        {
+          "word": "1D",
+          "guess": "MISS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "HYUNDAI"
+        },
+        {
+          "word": "6A",
+          "guess": "SACHDEV"
+        },
+        {
+          "word": "4D",
+          "guess": "PRICE"
+        },
+        {
+          "word": "3D",
+          "guess": "SHASHWAT"
+        },
+        {
+          "word": "8A",
+          "guess": "PATROL"
+        },
+        {
+          "word": "7D",
+          "guess": "OLE"
+        },
+        {
+          "word": "1D",
+          "guess": "MISS"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-1",
+  "news_date": "2026-12-17",
+  "grid": [
+    "#######C#",
+    "##AURELIA",
+    "S#T##P#T#",
+    "POLANSKY#",
+    "E#A##T###",
+    "CONGRESS#",
+    "I#T##I###",
+    "AMAZON###",
+    "L########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "CITY",
+      "clue": "He also coached special teams for the Kansas ____ Chiefs in 2012 and served as the St.",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/17/magnolia-mornings-december-17-2026/",
+        "published_date": "2026-12-17",
+        "title": "Magnolia Mornings: December 17, 2026"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "AURELIA",
+      "clue": "Appearing at the Game Awards in Los Angeles on 10 December, the singer revealed she would play the villainous ____ Vanderhoff in the forthcoming video game The Witcher 4.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://news.yahoo.com/lady-gaga-tipped-double-007-200000107.html",
+        "published_date": "2026-12-17",
+        "title": "Lady Gaga tipped for double 007 role as Bond girl and theme song singer"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "ATLANTA",
+      "clue": "His career in the league began in 2007 as an assistant special teams coach with the ____ Falcons, where his unit allowed just 49 punt return yards in a season, an NFL record.",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/17/magnolia-mornings-december-17-2026/",
+        "published_date": "2026-12-17",
+        "title": "Magnolia Mornings: December 17, 2026"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "EPSTEIN",
+      "clue": "Trump vetoes ____ bill; Congress could vote on override Thursday",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/17/magnolia-mornings-december-17-2026/",
+        "published_date": "2026-12-17",
+        "title": "Magnolia Mornings: December 17, 2026"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "SPECIAL",
+      "clue": "MSU hires McMahon as new ____ Teams Coordinator",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/17/magnolia-mornings-december-17-2026/",
+        "published_date": "2026-12-17",
+        "title": "Magnolia Mornings: December 17, 2026"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "POLANSKY",
+      "clue": "The speculation comes days after Gaga, whose real name is Stefani Germanotta, made her first public appearance since welcoming her daughter, Rose Bean ____, with her fiancé, Michael ____, 43, in June.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://news.yahoo.com/lady-gaga-tipped-double-007-200000107.html",
+        "published_date": "2026-12-17",
+        "title": "Lady Gaga tipped for double 007 role as Bond girl and theme song singer"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "CONGRESS",
+      "clue": "Trump vetoes Epstein bill; ____ could vote on override Thursday",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/17/magnolia-mornings-december-17-2026/",
+        "published_date": "2026-12-17",
+        "title": "Magnolia Mornings: December 17, 2026"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "AMAZON",
+      "clue": "NYC threatens to upend ____ delivery",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/17/magnolia-mornings-december-17-2026/",
+        "published_date": "2026-12-17",
+        "title": "Magnolia Mornings: December 17, 2026"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "4D",
+          "guess": "SPECIAL"
+        },
+        {
+          "word": "6A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "3D",
+          "guess": "EPSTEIN"
+        },
+        {
+          "word": "2D",
+          "guess": "ATLANTA"
+        },
+        {
+          "word": "1D",
+          "guess": "CITY"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "4D",
+          "guess": "SPECIAL"
+        },
+        {
+          "word": "6A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "3D",
+          "guess": "EPSTEIN"
+        },
+        {
+          "word": "5A",
+          "guess": "POLANSKY"
+        },
+        {
+          "word": "2A",
+          "guess": "AURELIA"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "AMAZON"
+        },
+        {
+          "word": "4D",
+          "guess": "SPECIAL"
+        },
+        {
+          "word": "6A",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "3D",
+          "guess": "EPSTEIN"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    }
+  ]
+}

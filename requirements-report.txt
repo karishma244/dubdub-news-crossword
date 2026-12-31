@@ -1,0 +1,2 @@
+# Optional: used only to regenerate the one-page PDF, not to run the engine.
+reportlab>=4,<6

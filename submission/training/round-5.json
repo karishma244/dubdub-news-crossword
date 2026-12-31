@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-5",
+  "news_date": "2026-12-23",
+  "grid": [
+    "F#C######",
+    "L#OREGON#",
+    "O#N#A##U#",
+    "R#G#STATE",
+    "I#R#T##T#",
+    "DEEPWATER",
+    "A#S#O##R#",
+    "##S#O####",
+    "####DIRTY"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "FLORIDA",
+      "clue": "BP has made similar offers to Alabama, ____, Mississippi and Texas.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/23/magnolia-mornings-december-23-2026/",
+        "published_date": "2026-12-23",
+        "title": "Magnolia Mornings: December 23, 2026"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "CONGRESS",
+      "clue": "Hegseth has testified to ____ about the war.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/23/magnolia-mornings-december-23-2026/",
+        "published_date": "2026-12-23",
+        "title": "Magnolia Mornings: December 23, 2026"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "OREGON",
+      "clue": "Each team plays three games, with MSU’s against UCLA, UCF and ____.",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/23/magnolia-mornings-december-23-2026/",
+        "published_date": "2026-12-23",
+        "title": "Magnolia Mornings: December 23, 2026"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "EASTWOOD",
+      "clue": "Music News Dec. 23: Clint ____, movie star, director, and musician, dies at 96",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.thecurrent.org/feature/2026/12/23/music-news-dec-23-clint-eastwood-movie-star-director-and-musician-dies-at-96",
+        "published_date": "2026-12-23",
+        "title": "Music News Dec. 23: Clint Eastwood, movie star, director, and musician, dies at 96"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "NUTTER",
+      "clue": "MSU softball to compete for ____ Cup",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/23/magnolia-mornings-december-23-2026/",
+        "published_date": "2026-12-23",
+        "title": "Magnolia Mornings: December 23, 2026"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "STATE",
+      "clue": "Miss. ____ receives $1.4 million to advance agricultural innovation",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/23/magnolia-mornings-december-23-2026/",
+        "published_date": "2026-12-23",
+        "title": "Magnolia Mornings: December 23, 2026"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "DEEPWATER",
+      "clue": "BP fills ____ Horizon trust fund",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/23/magnolia-mornings-december-23-2026/",
+        "published_date": "2026-12-23",
+        "title": "Magnolia Mornings: December 23, 2026"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "DIRTY",
+      "clue": "Sheppard, which used his catchphrase “Make My Day” from the 1971 film ____ Harry.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.thecurrent.org/feature/2026/12/23/music-news-dec-23-clint-eastwood-movie-star-director-and-musician-dies-at-96",
+        "published_date": "2026-12-23",
+        "title": "Music News Dec. 23: Clint Eastwood, movie star, director, and musician, dies at 96"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DEEPWATER"
+        },
+        {
+          "word": "4D",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "6A",
+          "guess": "STATE"
+        },
+        {
+          "word": "5D",
+          "guess": "NUTTER"
+        },
+        {
+          "word": "3A",
+          "guess": "OREGON"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "DEEPWATER"
+        },
+        {
+          "word": "5D",
+          "guess": "NUTTER"
+        },
+        {
+          "word": "4D",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "8A",
+          "guess": "DIRTY"
+        },
+        {
+          "word": "6A",
+          "guess": "STATE"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "NUTTER"
+        },
+        {
+          "word": "7A",
+          "guess": "DEEPWATER"
+        },
+        {
+          "word": "6A",
+          "guess": "STATE"
+        },
+        {
+          "word": "4D",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "2D",
+          "guess": "CONGRESS"
+        },
+        {
+          "word": "1D",
+          "guess": "FLORIDA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

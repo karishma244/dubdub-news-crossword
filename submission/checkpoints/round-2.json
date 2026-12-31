@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "rounds": 2,
+  "training_dates": [
+    "2026-12-17",
+    "2026-12-18"
+  ],
+  "observations": {
+    "sports_fan|current_affairs|headline": [
+      3,
+      0
+    ],
+    "sports_fan|sports|headline": [
+      4,
+      0
+    ],
+    "sports_fan|sports|detail": [
+      2,
+      0
+    ],
+    "sports_fan|entertainment|detail": [
+      0,
+      2
+    ],
+    "entertainment_fan|current_affairs|headline": [
+      3,
+      0
+    ],
+    "entertainment_fan|sports|headline": [
+      4,
+      0
+    ],
+    "entertainment_fan|entertainment|detail": [
+      2,
+      0
+    ],
+    "entertainment_fan|sports|detail": [
+      0,
+      2
+    ],
+    "current_affairs_fan|current_affairs|headline": [
+      3,
+      0
+    ],
+    "current_affairs_fan|sports|headline": [
+      4,
+      0
+    ],
+    "current_affairs_fan|entertainment|detail": [
+      0,
+      2
+    ],
+    "current_affairs_fan|sports|detail": [
+      0,
+      2
+    ],
+    "sports_fan|entertainment|headline": [
+      2,
+      0
+    ],
+    "sports_fan|current_affairs|detail": [
+      0,
+      3
+    ],
+    "entertainment_fan|entertainment|headline": [
+      2,
+      0
+    ],
+    "entertainment_fan|current_affairs|detail": [
+      0,
+      3
+    ],
+    "current_affairs_fan|entertainment|headline": [
+      2,
+      0
+    ],
+    "current_affairs_fan|current_affairs|detail": [
+      3,
+      0
+    ]
+  },
+  "prior": {
+    "alpha": 1,
+    "beta": 1
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "baseline-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#H####DEC",
+    "YOUTUBE##",
+    "#U####M##",
+    "#S####O##",
+    "LEFTWICH#",
+    "###O##R##",
+    "###TEXAS#",
+    "###A##T##",
+    "KILLERS##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "HOUSE",
+      "clue": "____ Democrats plan war powers resolution after Cuba strikes",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
+        "published_date": "2026-12-29",
+        "title": "Magnolia Mornings: December 29, 2026"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 1,
+      "col": 7,
+      "answer": "DEC",
+      "clue": "Music News ____. 29: Harry Styles surprise drops short film",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.thecurrent.org/feature/2026/12/29/music-news-dec-29-harry-styles-surprise-drops-short-film",
+        "published_date": "2026-12-29",
+        "title": "Music News Dec. 29: Harry Styles surprise drops short film"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "DEMOCRATS",
+      "clue": "House ____ plan war powers resolution after Cuba strikes",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
+        "published_date": "2026-12-29",
+        "title": "Magnolia Mornings: December 29, 2026"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "YOUTUBE",
+      "clue": "It’s called Berlin Berlin and was released on his ____ page last Sunday.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.thecurrent.org/feature/2026/12/29/music-news-dec-29-harry-styles-surprise-drops-short-film",
+        "published_date": "2026-12-29",
+        "title": "Music News Dec. 29: Harry Styles surprise drops short film"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "LEFTWICH",
+      "clue": "____ named new Ole Miss OC",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
+        "published_date": "2026-12-29",
+        "title": "Magnolia Mornings: December 29, 2026"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "TOTAL",
+      "clue": "____ year-end sales are now estimated to fall below 4 million.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
+        "published_date": "2026-12-29",
+        "title": "Magnolia Mornings: December 29, 2026"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "TEXAS",
+      "clue": "Leftwich joins the Ole Miss program after spending the past two seasons as the offensive coordinator and quarterbacks coach at ____ Tech.",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
+        "published_date": "2026-12-29",
+        "title": "Magnolia Mornings: December 29, 2026"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KILLERS",
+      "clue": "____ guitarist Dave Keuning has had an eventful year.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.thecurrent.org/feature/2026/12/29/music-news-dec-29-harry-styles-surprise-drops-short-film",
+        "published_date": "2026-12-29",
+        "title": "Music News Dec. 29: Harry Styles surprise drops short film"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "DEMOCRATS"
+        },
+        {
+          "word": "4A",
+          "guess": "LEFTWICH"
+        },
+        {
+          "word": "2A",
+          "guess": "DEC"
+        },
+        {
+          "word": "1D",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "6A",
+          "guess": "TEXAS"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "LEFTWICH"
+        },
+        {
+          "word": "3A",
+          "guess": "YOUTUBE"
+        },
+        {
+          "word": "2D",
+          "guess": "DEMOCRATS"
+        },
+        {
+          "word": "2A",
+          "guess": "DEC"
+        },
+        {
+          "word": "1D",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "7A",
+          "guess": "KILLERS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "LEFTWICH"
+        },
+        {
+          "word": "2D",
+          "guess": "DEMOCRATS"
+        },
+        {
+          "word": "2A",
+          "guess": "DEC"
+        },
+        {
+          "word": "5D",
+          "guess": "TOTAL"
+        },
+        {
+          "word": "1D",
+          "guess": "HOUSE"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

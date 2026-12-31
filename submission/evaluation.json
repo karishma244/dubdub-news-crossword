@@ -1,0 +1,76 @@
+{
+  "training_dates": [
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23"
+  ],
+  "final_dates": [
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30"
+  ],
+  "paired_comparison": [
+    {
+      "date": "2026-12-28",
+      "baseline": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "trained": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "baseline_distance": 0.6666666666666666,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "baseline": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "trained": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "baseline_distance": 0.0,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-30",
+      "baseline": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 7
+      },
+      "trained": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "baseline_distance": 0.6666666666666666,
+      "trained_distance": 0.0
+    }
+  ],
+  "baseline_mean_distance": 0.4444444444444444,
+  "trained_mean_distance": 0.0,
+  "improved_on_held_out": true,
+  "trained_target_hits": 9,
+  "total_persona_games": 9,
+  "creator_frozen_sha256": "ac56db27c2dae58c67a4e17f1995cb27d2f4f4b0d150fbb2ad802022dd1656fd",
+  "seed": 42,
+  "submission_date": "2026-12-31",
+  "previous_day_requirement_checked": true,
+  "limitations": [
+    "Only three held-out days; no statistical significance claim.",
+    "Fixed lexical retrieval player is easier to exploit than a human or independent semantic model.",
+    "Extractive fill-in-the-blank clues prioritize groundedness over editorial elegance.",
+    "Digest sections are treated as separate stories; source diversity is limited."
+  ]
+}

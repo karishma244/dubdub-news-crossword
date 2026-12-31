@@ -1,0 +1,232 @@
+{
+  "news_sha256": "a4cc97f27de3cb8431b968b097dd95170cad54d6f381fc344d38a593dd2e3458",
+  "creator_state_sha256": "7305f4301b4404c507168eb5a269b3f6873df71b559667e7aaa98b8d24437443",
+  "player_version": "extractive-context-v1",
+  "candidate_count": 112,
+  "words": {
+    "1A": {
+      "feature": "sports|detail",
+      "exposure": "detail",
+      "evidence_sha256": "60db5fff95cf5299cbdcea409ab7f317a6eb28722ace2b4025bebc51d987b28c"
+    },
+    "2D": {
+      "feature": "sports|detail",
+      "exposure": "detail",
+      "evidence_sha256": "0a5b95bc9543bb35a30ee8e08169a2e38f140cc0191de6b2cd93ff7a3acc11ef"
+    },
+    "3D": {
+      "feature": "current_affairs|headline",
+      "exposure": "headline",
+      "evidence_sha256": "a5a7643c7ca531e7000b705edc8b6c36afbb41543fd3ab6255a57dead9b04a23"
+    },
+    "4D": {
+      "feature": "entertainment|detail",
+      "exposure": "detail",
+      "evidence_sha256": "d6b33c1320bf69128665b2aaa94c8a17591e45363e9b553cabcb8bcab7fc0c28"
+    },
+    "5A": {
+      "feature": "current_affairs|headline",
+      "exposure": "headline",
+      "evidence_sha256": "8b3aa13971d4e4a73d8dec7485bd5105f6f7a923069c9e48eac920f9dfc6230a"
+    },
+    "6D": {
+      "feature": "sports|headline",
+      "exposure": "headline",
+      "evidence_sha256": "f744297a66f1f9a49546dd2691d7af6bb1e07fe5bf12d034c0ba47ae8a4fee61"
+    },
+    "7A": {
+      "feature": "entertainment|headline",
+      "exposure": "headline",
+      "evidence_sha256": "1276957f96ef27b8e1d7adaee3e5bc547ecaf07fffd8ceacf63943c91ba110c4"
+    },
+    "8A": {
+      "feature": "current_affairs|detail",
+      "exposure": "detail",
+      "evidence_sha256": "0b03501288bdf36471383debdf548959f5b4ae4e8101fd7cff3d07a0a77ff2e4"
+    }
+  },
+  "traces": {
+    "sports_fan": [
+      {
+        "word": "3D",
+        "pattern_before": "_______",
+        "confidence": 1.0,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "7A",
+        "pattern_before": "T______",
+        "confidence": 1.0,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "5A",
+        "pattern_before": "_E_____",
+        "confidence": 1.0,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "2D",
+        "pattern_before": "___L__E",
+        "confidence": 1.0,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "1A",
+        "pattern_before": "_______C_",
+        "confidence": 1.0,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "6D",
+        "pattern_before": "____",
+        "confidence": 0.8515,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "8A",
+        "pattern_before": "D_S_____",
+        "confidence": 0.0,
+        "correct": false,
+        "miss_streak_after": 1
+      },
+      {
+        "word": "4D",
+        "pattern_before": "_E__A",
+        "confidence": 0.0,
+        "correct": false,
+        "miss_streak_after": 2
+      }
+    ],
+    "entertainment_fan": [
+      {
+        "word": "3D",
+        "pattern_before": "_______",
+        "confidence": 1.0,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "5A",
+        "pattern_before": "_E_____",
+        "confidence": 1.0,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "4D",
+        "pattern_before": "_E___",
+        "confidence": 0.9811,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "7A",
+        "pattern_before": "T_A____",
+        "confidence": 0.9318,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "6D",
+        "pattern_before": "____",
+        "confidence": 0.8548,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "1A",
+        "pattern_before": "_________",
+        "confidence": 0.018,
+        "correct": false,
+        "miss_streak_after": 1
+      },
+      {
+        "word": "8A",
+        "pattern_before": "D_S_____",
+        "confidence": 0.0,
+        "correct": false,
+        "miss_streak_after": 2
+      },
+      {
+        "word": "2D",
+        "pattern_before": "___L__E",
+        "confidence": 0.0,
+        "correct": false,
+        "miss_streak_after": 3
+      }
+    ],
+    "current_affairs_fan": [
+      {
+        "word": "3D",
+        "pattern_before": "_______",
+        "confidence": 0.9829,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "7A",
+        "pattern_before": "T______",
+        "confidence": 1.0,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "5A",
+        "pattern_before": "_E_____",
+        "confidence": 0.9861,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "8A",
+        "pattern_before": "__S_____",
+        "confidence": 0.9741,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "6D",
+        "pattern_before": "___D",
+        "confidence": 1.0,
+        "correct": true,
+        "miss_streak_after": 0
+      },
+      {
+        "word": "1A",
+        "pattern_before": "_________",
+        "confidence": 0.0165,
+        "correct": false,
+        "miss_streak_after": 1
+      },
+      {
+        "word": "4D",
+        "pattern_before": "_E__A",
+        "confidence": 0.0,
+        "correct": false,
+        "miss_streak_after": 2
+      },
+      {
+        "word": "2D",
+        "pattern_before": "___L__E",
+        "confidence": 0.0,
+        "correct": false,
+        "miss_streak_after": 3
+      }
+    ]
+  },
+  "scores": {
+    "sports_fan": 6,
+    "entertainment_fan": 5,
+    "current_affairs_fan": 5
+  },
+  "target_distance": 0.0,
+  "seconds": 10.98,
+  "seed": 42
+}

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##D#M##C#",
+    "#JUCO##H#",
+    "J#N#V##I#",
+    "AMERICAN#",
+    "C#S#E##E#",
+    "K#D##MISS",
+    "S#A####E#",
+    "ODYSSEY##",
+    "N########"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "DUNESDAY",
+      "clue": "Forget ____, how about Pughsday.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.1065thearch.com/arch-music-news/the-year-in-entertainment-2026-movie-stars-had-their-moment/",
+        "published_date": "2026-12-28",
+        "title": "The Year in Entertainment 2026: Movie stars had their moment"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "MOVIE",
+      "clue": "The Year in Entertainment 2026: ____ stars had their moment",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.1065thearch.com/arch-music-news/the-year-in-entertainment-2026-movie-stars-had-their-moment/",
+        "published_date": "2026-12-28",
+        "title": "The Year in Entertainment 2026: Movie stars had their moment"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "CHINESE",
+      "clue": "tariffs on ____ imports, restored rare-earth shipments from China and committed Beijing to buying more American soybeans.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "JUCO",
+      "clue": "He is a proven winner with great success at multiple stops in his career, including ____ national championships and a Division 1 NCAA Sweet Sixteen appearance.",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "JACKSON",
+      "clue": "____ to consider kratom ban",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "AMERICAN",
+      "clue": "Cuban ____ celebrate U.S. strikes",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 6,
+      "answer": "MISS",
+      "clue": "No. 19 Ole ____ hosting Jackson State for first matchup since 2020",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+        "published_date": "2026-12-28",
+        "title": "Magnolia Mornings: December 28, 2026"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ODYSSEY",
+      "clue": "Alongside the actors we’ve previously mentioned, Hathaway also starred in The ____, playing Odysseus’ wife Penelope.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.1065thearch.com/arch-music-news/the-year-in-entertainment-2026-movie-stars-had-their-moment/",
+        "published_date": "2026-12-28",
+        "title": "The Year in Entertainment 2026: Movie stars had their moment"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "5D",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "7A",
+          "guess": "MISS"
+        },
+        {
+          "word": "2D",
+          "guess": "MOVIE"
+        },
+        {
+          "word": "4A",
+          "guess": "JUCO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "MISS"
+        },
+        {
+          "word": "6A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "5D",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "1D",
+          "guess": "DUNESDAY"
+        },
+        {
+          "word": "8A",
+          "guess": "ODYSSEY"
+        },
+        {
+          "word": "2D",
+          "guess": "MOVIE"
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "MISS"
+        },
+        {
+          "word": "3D",
+          "guess": "CHINESE"
+        },
+        {
+          "word": "6A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "5D",
+          "guess": "JACKSON"
+        },
+        {
+          "word": "2D",
+          "guess": "MOVIE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

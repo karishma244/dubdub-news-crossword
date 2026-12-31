@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "train-2",
+  "news_date": "2026-12-18",
+  "grid": [
+    "##R###G#P",
+    "##U#C#O#R",
+    "##S#O#V#E",
+    "##STATE#S",
+    "##I#C#R#I",
+    "#SACHIN#D",
+    "######OLE",
+    "##JIGAR#N",
+    "########T"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RUSSIA",
+      "clue": "The legislation bars American companies from importing or selling motor vehicles designed or manufactured in China, ____, Iran and North Korea starting next year.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
+        "published_date": "2026-12-18",
+        "title": "Magnolia Mornings: December 18, 2026"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "GOVERNOR",
+      "clue": "BGR was founded by former Mississippi ____ Haley Barbour.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
+        "published_date": "2026-12-18",
+        "title": "Magnolia Mornings: December 18, 2026"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "PRESIDENT",
+      "clue": "Brim, PhD, will become ____ of the firm.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
+        "published_date": "2026-12-18",
+        "title": "Magnolia Mornings: December 18, 2026"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "COACH",
+      "clue": "Miss. State adds Spavital as Linebackers ____",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
+        "published_date": "2026-12-18",
+        "title": "Magnolia Mornings: December 18, 2026"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "STATE",
+      "clue": "Miss. ____ adds Spavital as Linebackers Coach",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
+        "published_date": "2026-12-18",
+        "title": "Magnolia Mornings: December 18, 2026"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "SACHIN",
+      "clue": "Shah Rukh Khan praises ____-Jigar duo’s music in King, picks his favourite song",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-praises-sachin-jigar-duos-music-in-king-picks-his-favourite-song-11011979",
+        "published_date": "2026-12-18",
+        "title": "Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 7,
+      "answer": "OLE",
+      "clue": "____ Miss preps for bowl matchup with USC",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
+        "published_date": "2026-12-18",
+        "title": "Magnolia Mornings: December 18, 2026"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "JIGAR",
+      "clue": "Shah Rukh Khan praises Sachin-____ duo’s music in King, picks his favourite song",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-praises-sachin-jigar-duos-music-in-king-picks-his-favourite-song-11011979",
+        "published_date": "2026-12-18",
+        "title": "Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SACHIN"
+        },
+        {
+          "word": "4D",
+          "guess": "COACH"
+        },
+        {
+          "word": "5A",
+          "guess": "STATE"
+        },
+        {
+          "word": "7A",
+          "guess": "OLE"
+        },
+        {
+          "word": "8A",
+          "guess": "JIGAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SACHIN"
+        },
+        {
+          "word": "4D",
+          "guess": "COACH"
+        },
+        {
+          "word": "5A",
+          "guess": "STATE"
+        },
+        {
+          "word": "7A",
+          "guess": "OLE"
+        },
+        {
+          "word": "8A",
+          "guess": "JIGAR"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SACHIN"
+        },
+        {
+          "word": "4D",
+          "guess": "COACH"
+        },
+        {
+          "word": "1D",
+          "guess": "RUSSIA"
+        },
+        {
+          "word": "5A",
+          "guess": "STATE"
+        },
+        {
+          "word": "2D",
+          "guess": "GOVERNOR"
+        },
+        {
+          "word": "8A",
+          "guess": "JIGAR"
+        },
+        {
+          "word": "7A",
+          "guess": "OLE"
+        },
+        {
+          "word": "3D",
+          "guess": "PRESIDENT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

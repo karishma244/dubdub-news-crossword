@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve signed-by-hash submission artifacts byte-for-byte across platforms.
+submission/** -text
+*.pdf binary

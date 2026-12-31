@@ -1,0 +1,992 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-17",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 4
+    },
+    "target_distance": 0.3333333333333333,
+    "creator_update": {
+      "rule": "Update success estimates from observed guesses only; optimize next grid toward 5.5 per persona.",
+      "changes": [
+        {
+          "feature": "current_affairs_fan|current_affairs|headline",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 3,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|entertainment|detail",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 0,
+            "miss": 2
+          }
+        },
+        {
+          "feature": "current_affairs_fan|sports|detail",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 0,
+            "miss": 2
+          }
+        },
+        {
+          "feature": "current_affairs_fan|sports|headline",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 1,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|current_affairs|headline",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 3,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|entertainment|detail",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 2,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|sports|detail",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 0,
+            "miss": 2
+          }
+        },
+        {
+          "feature": "entertainment_fan|sports|headline",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 1,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|current_affairs|headline",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 3,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|entertainment|detail",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 0,
+            "miss": 2
+          }
+        },
+        {
+          "feature": "sports_fan|sports|detail",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 2,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|sports|headline",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 1,
+            "miss": 0
+          }
+        }
+      ],
+      "unattempted_censored": {
+        "sports_fan": 0,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 0
+      }
+    },
+    "state_before_sha256": "00c1b85236a6822b6552b8454d1b1267c39e26aa7e89e6bf5cc9cadc572b50c6",
+    "state_after_sha256": "51f565ba3b4ce134c0118c72d0a3acd03aca441fbdd5ca40cdbfcf920fba1474",
+    "selected_features": {
+      "1D": "sports|detail",
+      "2A": "entertainment|detail",
+      "2D": "sports|detail",
+      "3D": "current_affairs|headline",
+      "4D": "sports|headline",
+      "5A": "entertainment|detail",
+      "6A": "current_affairs|headline",
+      "7A": "current_affairs|headline"
+    },
+    "player_version": "extractive-context-v1"
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-18",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 8
+    },
+    "target_distance": 0.6666666666666666,
+    "creator_update": {
+      "rule": "Update success estimates from observed guesses only; optimize next grid toward 5.5 per persona.",
+      "changes": [
+        {
+          "feature": "current_affairs_fan|current_affairs|detail",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 3,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|entertainment|headline",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 2,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|sports|headline",
+          "before": {
+            "success": 1,
+            "miss": 0
+          },
+          "after": {
+            "success": 4,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|current_affairs|detail",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 0,
+            "miss": 3
+          }
+        },
+        {
+          "feature": "entertainment_fan|entertainment|headline",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 2,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|sports|headline",
+          "before": {
+            "success": 1,
+            "miss": 0
+          },
+          "after": {
+            "success": 4,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|current_affairs|detail",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 0,
+            "miss": 3
+          }
+        },
+        {
+          "feature": "sports_fan|entertainment|headline",
+          "before": {
+            "success": 0,
+            "miss": 0
+          },
+          "after": {
+            "success": 2,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|sports|headline",
+          "before": {
+            "success": 1,
+            "miss": 0
+          },
+          "after": {
+            "success": 4,
+            "miss": 0
+          }
+        }
+      ],
+      "unattempted_censored": {
+        "sports_fan": 0,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 0
+      }
+    },
+    "state_before_sha256": "51f565ba3b4ce134c0118c72d0a3acd03aca441fbdd5ca40cdbfcf920fba1474",
+    "state_after_sha256": "7305f4301b4404c507168eb5a269b3f6873df71b559667e7aaa98b8d24437443",
+    "selected_features": {
+      "1D": "current_affairs|detail",
+      "2D": "current_affairs|detail",
+      "3D": "current_affairs|detail",
+      "4D": "sports|headline",
+      "5A": "sports|headline",
+      "6A": "entertainment|headline",
+      "7A": "sports|headline",
+      "8A": "entertainment|headline"
+    },
+    "player_version": "extractive-context-v1"
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-21",
+    "words_solved": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "target_distance": 0.0,
+    "creator_update": {
+      "rule": "Update success estimates from observed guesses only; optimize next grid toward 5.5 per persona.",
+      "changes": [
+        {
+          "feature": "current_affairs_fan|current_affairs|detail",
+          "before": {
+            "success": 3,
+            "miss": 0
+          },
+          "after": {
+            "success": 4,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|current_affairs|headline",
+          "before": {
+            "success": 3,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|entertainment|detail",
+          "before": {
+            "success": 0,
+            "miss": 2
+          },
+          "after": {
+            "success": 0,
+            "miss": 3
+          }
+        },
+        {
+          "feature": "current_affairs_fan|entertainment|headline",
+          "before": {
+            "success": 2,
+            "miss": 0
+          },
+          "after": {
+            "success": 3,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|sports|detail",
+          "before": {
+            "success": 0,
+            "miss": 2
+          },
+          "after": {
+            "success": 0,
+            "miss": 4
+          }
+        },
+        {
+          "feature": "current_affairs_fan|sports|headline",
+          "before": {
+            "success": 4,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|current_affairs|detail",
+          "before": {
+            "success": 0,
+            "miss": 3
+          },
+          "after": {
+            "success": 0,
+            "miss": 4
+          }
+        },
+        {
+          "feature": "entertainment_fan|current_affairs|headline",
+          "before": {
+            "success": 3,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|entertainment|detail",
+          "before": {
+            "success": 2,
+            "miss": 0
+          },
+          "after": {
+            "success": 3,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|entertainment|headline",
+          "before": {
+            "success": 2,
+            "miss": 0
+          },
+          "after": {
+            "success": 3,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|sports|detail",
+          "before": {
+            "success": 0,
+            "miss": 2
+          },
+          "after": {
+            "success": 0,
+            "miss": 4
+          }
+        },
+        {
+          "feature": "entertainment_fan|sports|headline",
+          "before": {
+            "success": 4,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|current_affairs|detail",
+          "before": {
+            "success": 0,
+            "miss": 3
+          },
+          "after": {
+            "success": 0,
+            "miss": 4
+          }
+        },
+        {
+          "feature": "sports_fan|current_affairs|headline",
+          "before": {
+            "success": 3,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|entertainment|detail",
+          "before": {
+            "success": 0,
+            "miss": 2
+          },
+          "after": {
+            "success": 0,
+            "miss": 3
+          }
+        },
+        {
+          "feature": "sports_fan|entertainment|headline",
+          "before": {
+            "success": 2,
+            "miss": 0
+          },
+          "after": {
+            "success": 3,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|sports|detail",
+          "before": {
+            "success": 2,
+            "miss": 0
+          },
+          "after": {
+            "success": 4,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|sports|headline",
+          "before": {
+            "success": 4,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        }
+      ],
+      "unattempted_censored": {
+        "sports_fan": 0,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 0
+      }
+    },
+    "state_before_sha256": "7305f4301b4404c507168eb5a269b3f6873df71b559667e7aaa98b8d24437443",
+    "state_after_sha256": "0d14ca06fc9fcc8d2d5bb47eb2ee948fe9cbe9ec54382b982d44b2fbedac19bd",
+    "selected_features": {
+      "1A": "sports|detail",
+      "2D": "sports|detail",
+      "3D": "current_affairs|headline",
+      "4D": "entertainment|detail",
+      "5A": "current_affairs|headline",
+      "6D": "sports|headline",
+      "7A": "entertainment|headline",
+      "8A": "current_affairs|detail"
+    },
+    "player_version": "extractive-context-v1"
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-22",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 5
+    },
+    "target_distance": 0.0,
+    "creator_update": {
+      "rule": "Update success estimates from observed guesses only; optimize next grid toward 5.5 per persona.",
+      "changes": [
+        {
+          "feature": "current_affairs_fan|current_affairs|detail",
+          "before": {
+            "success": 4,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|current_affairs|headline",
+          "before": {
+            "success": 5,
+            "miss": 0
+          },
+          "after": {
+            "success": 7,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|entertainment|detail",
+          "before": {
+            "success": 0,
+            "miss": 3
+          },
+          "after": {
+            "success": 0,
+            "miss": 5
+          }
+        },
+        {
+          "feature": "current_affairs_fan|entertainment|headline",
+          "before": {
+            "success": 3,
+            "miss": 0
+          },
+          "after": {
+            "success": 4,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|sports|detail",
+          "before": {
+            "success": 0,
+            "miss": 4
+          },
+          "after": {
+            "success": 0,
+            "miss": 5
+          }
+        },
+        {
+          "feature": "current_affairs_fan|sports|headline",
+          "before": {
+            "success": 5,
+            "miss": 0
+          },
+          "after": {
+            "success": 6,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|current_affairs|detail",
+          "before": {
+            "success": 0,
+            "miss": 4
+          },
+          "after": {
+            "success": 0,
+            "miss": 5
+          }
+        },
+        {
+          "feature": "entertainment_fan|current_affairs|headline",
+          "before": {
+            "success": 5,
+            "miss": 0
+          },
+          "after": {
+            "success": 7,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|entertainment|detail",
+          "before": {
+            "success": 3,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|entertainment|headline",
+          "before": {
+            "success": 3,
+            "miss": 0
+          },
+          "after": {
+            "success": 4,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|sports|detail",
+          "before": {
+            "success": 0,
+            "miss": 4
+          },
+          "after": {
+            "success": 0,
+            "miss": 5
+          }
+        },
+        {
+          "feature": "entertainment_fan|sports|headline",
+          "before": {
+            "success": 5,
+            "miss": 0
+          },
+          "after": {
+            "success": 6,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|current_affairs|detail",
+          "before": {
+            "success": 0,
+            "miss": 4
+          },
+          "after": {
+            "success": 0,
+            "miss": 5
+          }
+        },
+        {
+          "feature": "sports_fan|current_affairs|headline",
+          "before": {
+            "success": 5,
+            "miss": 0
+          },
+          "after": {
+            "success": 7,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|entertainment|detail",
+          "before": {
+            "success": 0,
+            "miss": 3
+          },
+          "after": {
+            "success": 0,
+            "miss": 5
+          }
+        },
+        {
+          "feature": "sports_fan|entertainment|headline",
+          "before": {
+            "success": 3,
+            "miss": 0
+          },
+          "after": {
+            "success": 4,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|sports|detail",
+          "before": {
+            "success": 4,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|sports|headline",
+          "before": {
+            "success": 5,
+            "miss": 0
+          },
+          "after": {
+            "success": 6,
+            "miss": 0
+          }
+        }
+      ],
+      "unattempted_censored": {
+        "sports_fan": 0,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 0
+      }
+    },
+    "state_before_sha256": "0d14ca06fc9fcc8d2d5bb47eb2ee948fe9cbe9ec54382b982d44b2fbedac19bd",
+    "state_after_sha256": "4678a11b228d42160b5eafe4efbeb04ec4383ebc57bb50aa95decc9e5aa46e05",
+    "selected_features": {
+      "1A": "entertainment|detail",
+      "2D": "entertainment|headline",
+      "3A": "sports|headline",
+      "4D": "entertainment|detail",
+      "5A": "current_affairs|headline",
+      "5D": "sports|detail",
+      "6A": "current_affairs|headline",
+      "7A": "current_affairs|detail"
+    },
+    "player_version": "extractive-context-v1"
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-23",
+    "words_solved": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "target_distance": 0.0,
+    "creator_update": {
+      "rule": "Update success estimates from observed guesses only; optimize next grid toward 5.5 per persona.",
+      "changes": [
+        {
+          "feature": "current_affairs_fan|current_affairs|detail",
+          "before": {
+            "success": 5,
+            "miss": 0
+          },
+          "after": {
+            "success": 7,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|current_affairs|headline",
+          "before": {
+            "success": 7,
+            "miss": 0
+          },
+          "after": {
+            "success": 9,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|entertainment|detail",
+          "before": {
+            "success": 0,
+            "miss": 5
+          },
+          "after": {
+            "success": 0,
+            "miss": 6
+          }
+        },
+        {
+          "feature": "current_affairs_fan|entertainment|headline",
+          "before": {
+            "success": 4,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "current_affairs_fan|sports|detail",
+          "before": {
+            "success": 0,
+            "miss": 5
+          },
+          "after": {
+            "success": 0,
+            "miss": 6
+          }
+        },
+        {
+          "feature": "current_affairs_fan|sports|headline",
+          "before": {
+            "success": 6,
+            "miss": 0
+          },
+          "after": {
+            "success": 7,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|current_affairs|detail",
+          "before": {
+            "success": 0,
+            "miss": 5
+          },
+          "after": {
+            "success": 0,
+            "miss": 7
+          }
+        },
+        {
+          "feature": "entertainment_fan|current_affairs|headline",
+          "before": {
+            "success": 7,
+            "miss": 0
+          },
+          "after": {
+            "success": 9,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|entertainment|detail",
+          "before": {
+            "success": 5,
+            "miss": 0
+          },
+          "after": {
+            "success": 6,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|entertainment|headline",
+          "before": {
+            "success": 4,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "entertainment_fan|sports|detail",
+          "before": {
+            "success": 0,
+            "miss": 5
+          },
+          "after": {
+            "success": 0,
+            "miss": 6
+          }
+        },
+        {
+          "feature": "entertainment_fan|sports|headline",
+          "before": {
+            "success": 6,
+            "miss": 0
+          },
+          "after": {
+            "success": 7,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|current_affairs|detail",
+          "before": {
+            "success": 0,
+            "miss": 5
+          },
+          "after": {
+            "success": 0,
+            "miss": 7
+          }
+        },
+        {
+          "feature": "sports_fan|current_affairs|headline",
+          "before": {
+            "success": 7,
+            "miss": 0
+          },
+          "after": {
+            "success": 9,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|entertainment|detail",
+          "before": {
+            "success": 0,
+            "miss": 5
+          },
+          "after": {
+            "success": 0,
+            "miss": 6
+          }
+        },
+        {
+          "feature": "sports_fan|entertainment|headline",
+          "before": {
+            "success": 4,
+            "miss": 0
+          },
+          "after": {
+            "success": 5,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|sports|detail",
+          "before": {
+            "success": 5,
+            "miss": 0
+          },
+          "after": {
+            "success": 6,
+            "miss": 0
+          }
+        },
+        {
+          "feature": "sports_fan|sports|headline",
+          "before": {
+            "success": 6,
+            "miss": 0
+          },
+          "after": {
+            "success": 7,
+            "miss": 0
+          }
+        }
+      ],
+      "unattempted_censored": {
+        "sports_fan": 0,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 0
+      }
+    },
+    "state_before_sha256": "4678a11b228d42160b5eafe4efbeb04ec4383ebc57bb50aa95decc9e5aa46e05",
+    "state_after_sha256": "ac56db27c2dae58c67a4e17f1995cb27d2f4f4b0d150fbb2ad802022dd1656fd",
+    "selected_features": {
+      "1D": "current_affairs|detail",
+      "2D": "current_affairs|detail",
+      "3A": "sports|detail",
+      "4D": "entertainment|headline",
+      "5D": "sports|headline",
+      "6A": "current_affairs|headline",
+      "7A": "current_affairs|headline",
+      "8A": "entertainment|detail"
+    },
+    "player_version": "extractive-context-v1"
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "description": "Public publisher pages; downloaded full text stays in ignored .cache. Train/final date splits are fixed before training.",
+  "days": [
+    {
+      "date": "2026-12-17",
+      "split": "train",
+      "sources": [
+        {
+          "url": "https://magnoliatribune.com/2026/12/17/magnolia-mornings-december-17-2026/",
+          "parser": "magnolia_digest"
+        },
+        {
+          "url": "https://news.yahoo.com/lady-gaga-tipped-double-007-200000107.html",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "split": "train",
+      "sources": [
+        {
+          "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
+          "parser": "magnolia_digest"
+        },
+        {
+          "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-praises-sachin-jigar-duos-music-in-king-picks-his-favourite-song-11011979",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "split": "train",
+      "sources": [
+        {
+          "url": "https://magnoliatribune.com/2026/12/21/magnolia-mornings-december-21-2026/",
+          "parser": "magnolia_digest"
+        },
+        {
+          "url": "https://news18.com/agency-feeds/trained-in-kickboxing-and-martial-arts-for-king-says-suhana-khan-10476378.html",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "split": "train",
+      "sources": [
+        {
+          "url": "https://magnoliatribune.com/2026/12/22/magnolia-mornings-december-22-2026/",
+          "parser": "magnolia_digest"
+        },
+        {
+          "url": "https://musicrow.com/2026/12/matthew-west-to-bring-come-home-for-christmas-to-life-in-new-original-christmas-movie",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "split": "train",
+      "sources": [
+        {
+          "url": "https://magnoliatribune.com/2026/12/23/magnolia-mornings-december-23-2026/",
+          "parser": "magnolia_digest"
+        },
+        {
+          "url": "https://www.thecurrent.org/feature/2026/12/23/music-news-dec-23-clint-eastwood-movie-star-director-and-musician-dies-at-96",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "split": "final",
+      "sources": [
+        {
+          "url": "https://magnoliatribune.com/2026/12/28/magnolia-mornings-december-28-2026/",
+          "parser": "magnolia_digest"
+        },
+        {
+          "url": "https://www.1065thearch.com/arch-music-news/the-year-in-entertainment-2026-movie-stars-had-their-moment/",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "split": "final",
+      "sources": [
+        {
+          "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
+          "parser": "magnolia_digest"
+        },
+        {
+          "url": "https://www.thecurrent.org/feature/2026/12/29/music-news-dec-29-harry-styles-surprise-drops-short-film",
+          "topic": "entertainment"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "split": "final",
+      "sources": [
+        {
+          "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+          "parser": "magnolia_digest"
+        },
+        {
+          "url": "https://radioandmusic.com/news-entertainment/shashwat-sachdev-praises-hans-zimmer-and-a-r-rahmans-ramayana-collaboration",
+          "topic": "entertainment"
+        }
+      ]
+    }
+  ]
+}
