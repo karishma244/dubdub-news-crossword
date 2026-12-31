@@ -2,43 +2,29 @@
   "puzzle_id": "train-1",
   "news_date": "2026-12-17",
   "grid": [
-    "#######C#",
-    "##AURELIA",
-    "S#T##P#T#",
+    "#########",
+    "#LAS#E#O#",
+    "S#T##P#D#",
     "POLANSKY#",
-    "E#A##T###",
+    "E#A##T#S#",
     "CONGRESS#",
-    "I#T##I###",
-    "AMAZON###",
+    "I#T##I#E#",
+    "AMAZON#Y#",
     "L########"
   ],
   "words": [
     {
-      "id": "1D",
-      "direction": "down",
-      "row": 1,
-      "col": 8,
-      "answer": "CITY",
-      "clue": "He also coached special teams for the Kansas ____ Chiefs in 2012 and served as the St.",
+      "id": "1A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "LAS",
+      "clue": "He most recently served as special teams coordinator for the ____ Vegas Raiders from 2022 to 2025.",
       "topic": "sports",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/17/magnolia-mornings-december-17-2026/",
         "published_date": "2026-12-17",
         "title": "Magnolia Mornings: December 17, 2026"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 2,
-      "col": 3,
-      "answer": "AURELIA",
-      "clue": "Appearing at the Game Awards in Los Angeles on 10 December, the singer revealed she would play the villainous ____ Vanderhoff in the forthcoming video game The Witcher 4.",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://news.yahoo.com/lady-gaga-tipped-double-007-200000107.html",
-        "published_date": "2026-12-17",
-        "title": "Lady Gaga tipped for double 007 role as Bond girl and theme song singer"
       }
     },
     {
@@ -72,6 +58,20 @@
     {
       "id": "4D",
       "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "ODYSSEY",
+      "clue": "The actor, whose other credits include The Batman and Harry Potter and the Goblet of Fire, has also appeared in The ____, The Drama and Primetime this year.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://news.yahoo.com/lady-gaga-tipped-double-007-200000107.html",
+        "published_date": "2026-12-17",
+        "title": "Lady Gaga tipped for double 007 role as Bond girl and theme song singer"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
       "row": 3,
       "col": 1,
       "answer": "SPECIAL",
@@ -84,7 +84,7 @@
       }
     },
     {
-      "id": "5A",
+      "id": "6A",
       "direction": "across",
       "row": 4,
       "col": 1,
@@ -98,7 +98,7 @@
       }
     },
     {
-      "id": "6A",
+      "id": "7A",
       "direction": "across",
       "row": 6,
       "col": 1,
@@ -112,7 +112,7 @@
       }
     },
     {
-      "id": "7A",
+      "id": "8A",
       "direction": "across",
       "row": 8,
       "col": 1,
@@ -131,15 +131,15 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "7A",
+          "word": "8A",
           "guess": "AMAZON"
         },
         {
-          "word": "4D",
+          "word": "5D",
           "guess": "SPECIAL"
         },
         {
-          "word": "6A",
+          "word": "7A",
           "guess": "CONGRESS"
         },
         {
@@ -151,15 +151,15 @@
           "guess": "ATLANTA"
         },
         {
-          "word": "1D",
-          "guess": "CITY"
+          "word": "1A",
+          "guess": "LAS"
         },
         {
-          "word": "5A",
+          "word": "6A",
           "guess": ""
         },
         {
-          "word": "2A",
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "7A",
+          "word": "8A",
           "guess": "AMAZON"
         },
         {
-          "word": "4D",
+          "word": "5D",
           "guess": "SPECIAL"
         },
         {
-          "word": "6A",
+          "word": "7A",
           "guess": "CONGRESS"
+        },
+        {
+          "word": "6A",
+          "guess": "POLANSKY"
+        },
+        {
+          "word": "4D",
+          "guess": "ODYSSEY"
         },
         {
           "word": "3D",
           "guess": "EPSTEIN"
         },
         {
-          "word": "5A",
-          "guess": "POLANSKY"
-        },
-        {
-          "word": "2A",
-          "guess": "AURELIA"
-        },
-        {
-          "word": "2D",
+          "word": "1A",
           "guess": ""
         },
         {
-          "word": "1D",
+          "word": "2D",
           "guess": ""
         }
       ],
@@ -209,15 +209,15 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "7A",
+          "word": "8A",
           "guess": "AMAZON"
         },
         {
-          "word": "4D",
+          "word": "5D",
           "guess": "SPECIAL"
         },
         {
-          "word": "6A",
+          "word": "7A",
           "guess": "CONGRESS"
         },
         {
@@ -225,19 +225,19 @@
           "guess": "EPSTEIN"
         },
         {
-          "word": "5A",
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
           "guess": ""
         },
         {
           "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "2A",
-          "guess": ""
-        },
-        {
-          "word": "1D",
           "guess": ""
         }
       ],

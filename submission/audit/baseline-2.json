@@ -1,7 +1,7 @@
 {
   "news_sha256": "1ed1f8d790646add3ccf59b25fbb3ff9add77c166fe8dcf92468159b4e45cbb8",
   "creator_state_sha256": "00c1b85236a6822b6552b8454d1b1267c39e26aa7e89e6bf5cc9cadc572b50c6",
-  "player_version": "extractive-context-v1",
+  "player_version": "extractive-context-v2",
   "candidate_count": 113,
   "words": {
     "1D": {
@@ -78,7 +78,7 @@
       {
         "word": "6A",
         "pattern_before": "___A_",
-        "confidence": 0.9869,
+        "confidence": 0.987,
         "correct": true,
         "miss_streak_after": 0
       },
@@ -194,7 +194,7 @@
       {
         "word": "1D",
         "pattern_before": "____E",
-        "confidence": 0.9763,
+        "confidence": 0.957,
         "correct": true,
         "miss_streak_after": 0
       },
@@ -227,6 +227,6 @@
     "current_affairs_fan": 5
   },
   "target_distance": 0.0,
-  "seconds": 7.63,
+  "seconds": 5.066,
   "seed": 42
 }

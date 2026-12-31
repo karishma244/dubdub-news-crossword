@@ -1,7 +1,7 @@
 {
   "news_sha256": "e748387defc2ec93ce5daba468f306fa96d948ec9f7757f0f02383435fc6dd0e",
   "creator_state_sha256": "00c1b85236a6822b6552b8454d1b1267c39e26aa7e89e6bf5cc9cadc572b50c6",
-  "player_version": "extractive-context-v1",
+  "player_version": "extractive-context-v2",
   "candidate_count": 105,
   "words": {
     "1D": {
@@ -64,14 +64,14 @@
       {
         "word": "6A",
         "pattern_before": "_____",
-        "confidence": 0.9034,
+        "confidence": 0.9035,
         "correct": true,
         "miss_streak_after": 0
       },
       {
         "word": "7A",
         "pattern_before": "S____",
-        "confidence": 0.8288,
+        "confidence": 0.8286,
         "correct": true,
         "miss_streak_after": 0
       },
@@ -166,14 +166,14 @@
       {
         "word": "5A",
         "pattern_before": "________",
-        "confidence": 0.9876,
+        "confidence": 0.98,
         "correct": true,
         "miss_streak_after": 0
       },
       {
         "word": "4D",
         "pattern_before": "_A_____",
-        "confidence": 0.988,
+        "confidence": 0.9868,
         "correct": true,
         "miss_streak_after": 0
       },
@@ -187,14 +187,14 @@
       {
         "word": "7A",
         "pattern_before": "S____",
-        "confidence": 0.835,
+        "confidence": 0.8352,
         "correct": true,
         "miss_streak_after": 0
       },
       {
         "word": "8A",
         "pattern_before": "_____",
-        "confidence": 0.0037,
+        "confidence": 0.0081,
         "correct": false,
         "miss_streak_after": 1
       },
@@ -227,6 +227,6 @@
     "current_affairs_fan": 4
   },
   "target_distance": 0.6666666666666666,
-  "seconds": 7.412,
+  "seconds": 4.609,
   "seed": 42
 }

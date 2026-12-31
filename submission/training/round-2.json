@@ -2,25 +2,39 @@
   "puzzle_id": "train-2",
   "news_date": "2026-12-18",
   "grid": [
-    "##R###G#P",
-    "##U#C#O#R",
-    "##S#O#V#E",
-    "##STATE#S",
-    "##I#C#R#I",
-    "#SACHIN#D",
-    "######OLE",
-    "##JIGAR#N",
-    "########T"
+    "###SONG#F",
+    "###P##OLE",
+    "#SHAH#V#B",
+    "###V##E#R",
+    "##JIGAR#U",
+    "###T##N#A",
+    "##BARBOUR",
+    "###L##R#Y",
+    "#########"
   ],
   "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "SONG",
+      "clue": "Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite ____",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-praises-sachin-jigar-duos-music-in-king-picks-his-favourite-song-11011979",
+        "published_date": "2026-12-18",
+        "title": "Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song"
+      }
+    },
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "RUSSIA",
-      "clue": "The legislation bars American companies from importing or selling motor vehicles designed or manufactured in China, ____, Iran and North Korea starting next year.",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "SPAVITAL",
+      "clue": "Miss. State adds ____ as Linebackers Coach",
+      "topic": "sports",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
         "published_date": "2026-12-18",
@@ -46,8 +60,8 @@
       "direction": "down",
       "row": 1,
       "col": 9,
-      "answer": "PRESIDENT",
-      "clue": "Brim, PhD, will become ____ of the firm.",
+      "answer": "FEBRUARY",
+      "clue": "According to the Mississippi Museum of Art (MMA), the planetarium will reopen on ____ 27, 2027, after being closed in 2018,” WJTV reported.",
       "topic": "current_affairs",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
@@ -56,51 +70,9 @@
       }
     },
     {
-      "id": "4D",
-      "direction": "down",
+      "id": "4A",
+      "direction": "across",
       "row": 2,
-      "col": 5,
-      "answer": "COACH",
-      "clue": "Miss. State adds Spavital as Linebackers ____",
-      "topic": "sports",
-      "source": {
-        "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
-        "published_date": "2026-12-18",
-        "title": "Magnolia Mornings: December 18, 2026"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 4,
-      "col": 3,
-      "answer": "STATE",
-      "clue": "Miss. ____ adds Spavital as Linebackers Coach",
-      "topic": "sports",
-      "source": {
-        "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
-        "published_date": "2026-12-18",
-        "title": "Magnolia Mornings: December 18, 2026"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "SACHIN",
-      "clue": "Shah Rukh Khan praises ____-Jigar duo’s music in King, picks his favourite song",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-praises-sachin-jigar-duos-music-in-king-picks-his-favourite-song-11011979",
-        "published_date": "2026-12-18",
-        "title": "Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song"
-      }
-    },
-    {
-      "id": "7A",
-      "direction": "across",
-      "row": 7,
       "col": 7,
       "answer": "OLE",
       "clue": "____ Miss preps for bowl matchup with USC",
@@ -112,9 +84,23 @@
       }
     },
     {
-      "id": "8A",
+      "id": "5A",
       "direction": "across",
-      "row": 8,
+      "row": 3,
+      "col": 2,
+      "answer": "SHAH",
+      "clue": "____ Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-praises-sachin-jigar-duos-music-in-king-picks-his-favourite-song-11011979",
+        "published_date": "2026-12-18",
+        "title": "Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
       "col": 3,
       "answer": "JIGAR",
       "clue": "Shah Rukh Khan praises Sachin-____ duo’s music in King, picks his favourite song",
@@ -124,6 +110,20 @@
         "published_date": "2026-12-18",
         "title": "Shah Rukh Khan praises Sachin-Jigar duo’s music in King, picks his favourite song"
       }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "BARBOUR",
+      "clue": "BGR was founded by former Mississippi Governor Haley ____.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/18/magnolia-mornings-december-18-2026/",
+        "published_date": "2026-12-18",
+        "title": "Magnolia Mornings: December 18, 2026"
+      }
     }
   ],
   "plays": [
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "SACHIN"
+          "word": "1D",
+          "guess": "SPAVITAL"
         },
         {
-          "word": "4D",
-          "guess": "COACH"
-        },
-        {
-          "word": "5A",
-          "guess": "STATE"
-        },
-        {
-          "word": "7A",
+          "word": "4A",
           "guess": "OLE"
         },
         {
-          "word": "8A",
+          "word": "6A",
           "guess": "JIGAR"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "1A",
+          "guess": "SONG"
         },
         {
           "word": "3D",
           "guess": ""
         },
         {
-          "word": "2D",
+          "word": "7A",
           "guess": ""
         },
         {
-          "word": "1D",
+          "word": "2D",
           "guess": ""
         }
       ],
@@ -170,24 +170,28 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
+          "word": "1D",
+          "guess": "SPAVITAL"
+        },
+        {
           "word": "6A",
-          "guess": "SACHIN"
+          "guess": "JIGAR"
         },
         {
-          "word": "4D",
-          "guess": "COACH"
-        },
-        {
-          "word": "5A",
-          "guess": "STATE"
-        },
-        {
-          "word": "7A",
+          "word": "4A",
           "guess": "OLE"
         },
         {
-          "word": "8A",
-          "guess": "JIGAR"
+          "word": "5A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "1A",
+          "guess": "SONG"
+        },
+        {
+          "word": "7A",
+          "guess": ""
         },
         {
           "word": "3D",
@@ -195,10 +199,6 @@
         },
         {
           "word": "2D",
-          "guess": ""
-        },
-        {
-          "word": "1D",
           "guess": ""
         }
       ],
@@ -209,36 +209,36 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6A",
-          "guess": "SACHIN"
-        },
-        {
-          "word": "4D",
-          "guess": "COACH"
-        },
-        {
           "word": "1D",
-          "guess": "RUSSIA"
+          "guess": "SPAVITAL"
         },
         {
-          "word": "5A",
-          "guess": "STATE"
+          "word": "7A",
+          "guess": "BARBOUR"
         },
         {
           "word": "2D",
           "guess": "GOVERNOR"
         },
         {
-          "word": "8A",
+          "word": "6A",
           "guess": "JIGAR"
         },
         {
-          "word": "7A",
+          "word": "4A",
           "guess": "OLE"
         },
         {
           "word": "3D",
-          "guess": "PRESIDENT"
+          "guess": "FEBRUARY"
+        },
+        {
+          "word": "1A",
+          "guess": "SONG"
+        },
+        {
+          "word": "5A",
+          "guess": "SHAH"
         }
       ],
       "gave_up": false,

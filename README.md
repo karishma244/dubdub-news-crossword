@@ -12,7 +12,7 @@ For the easiest local walkthrough, open a terminal in this folder and run:
 python demo.py --open
 ```
 
-This opens **http://127.0.0.1:8765**. Three tabs let you try a crossword yourself, replay the recorded persona guesses, and launch real tests or the complete engine with live output. The demo uses the shipped puzzle files; its answer-reveal UI is separate from the answer-blind engine player. A fresh demo engine run writes to `.cache/demo-output/` and does not replace submission files. The server listens only on loopback. Ctrl+C stops it.
+This opens **http://127.0.0.1:8765**. Three tabs let you try a crossword yourself, replay recorded persona guesses, and launch real tests or the complete engine. The run view displays three live persona boards, actual guesses and miss streaks, and the automatic creator update after each training round. The demo uses the shipped puzzle files; its answer-reveal UI is separate from the answer-blind engine player. A fresh demo engine run writes to `.cache/demo-output/` and does not replace submission files. The server listens only on loopback. Ctrl+C stops it.
 
 To run the engine directly:
 
@@ -36,15 +36,17 @@ Scores: sports / entertainment / current affairs; target 5–6 per persona.
 | Train 2 | 2026-12-18 | 5 / 5 / 8 |
 | Train 3 | 2026-12-21 | 6 / 5 / 5 |
 | Train 4 | 2026-12-22 | 5 / 6 / 5 |
-| Train 5 | 2026-12-23 | 5 / 5 / 6 |
+| Train 5 | 2026-12-23 | 5 / 6 / 5 |
 
 | Held-out day | Initial creator | Trained creator |
 |---|---|---|
-| 2026-12-28 | 5 / 7 / 4 | 5 / 6 / 5 |
-| 2026-12-29 | 5 / 6 / 5 | 5 / 6 / 5 |
-| 2026-12-30 | 7 / 6 / 7 | 5 / 6 / 5 |
+| 2026-12-28 | 5 / 7 / 4 | 6 / 5 / 5 |
+| 2026-12-29 | 5 / 6 / 5 | 6 / 5 / 5 |
+| 2026-12-30 | 7 / 5 / 6 | 5 / 5 / 6 |
 
-Mean distance outside the target band: **0.444 → 0.000**. Target hits: **5/9 → 9/9**. Three held-out days are a small descriptive evaluation. These results use the extractive player implemented here, not humans or an independent LLM. `submission/evaluation.json` is the machine-written source of these figures. There is no claim that results improve monotonically: training round 2 is worse than round 1.
+Mean distance outside target: **0.333 → 0.000**. Target hits: **6/9 → 9/9**. These are actual fixed-retrieval-player results, not human or LLM-player scores. Three dates provide a descriptive comparison, not broad proof of generalization. The creator received no training feedback from final dates; the dates have nevertheless been seen during engineering and are not an untouched benchmark.
+
+Additional controls, when generated, are in `submission/robustness_report.json`: fixed seeds 11/42/99, a second BM25-style player, headlines-only access and a no-news negative control. Seeds reuse the same news dates and are not independent news samples.
 
 ## How it works
 
@@ -135,7 +137,7 @@ No prompt or parameter edits are needed between training rounds. Configuring the
 | `tests/` | Leakage, dates, stopping, geometry and feedback tests |
 | `demo.py`, `demo/` | Local interactive walkthrough, puzzle entry and real run buttons |
 | `submission/` | Final files to attach, one-page note and results |
-| `docs/` | Hinglish walkthrough and submission email draft |
+| `docs/` | English reviewer walkthrough, submission checklist and email draft |
 
 ## Limitations and next experiments
 
@@ -148,3 +150,13 @@ No prompt or parameter edits are needed between training rounds. Configuring the
 - Full article HTML can change, disappear or block requests. Keep local snapshots for the live walkthrough; hashes expose changes. The cache is excluded from Git and the source ZIP.
 
 **AI assistance:** implementation and documentation were developed with AI assistance, permitted by the assignment. The submitted scores are produced by running the code. Understand the walkthrough before presenting it; no claim of unaided authorship or an external LLM run is made.
+
+## Live progress, offline controls and optional model support
+
+Operational events can be recorded with --events output/events.jsonl. They expose a masked board and public slots, never a hidden solution as player input. The interface paces actual events for readability. English per-persona assessments explain whether each round was too hard, too easy or in target; the exact observed count changes remain inspectable.
+
+Run python scripts/run_robustness.py after the main experiment to evaluate fixed seeds 11, 42 and 99, a second BM25-style retrieval player, headlines-only access, and a no-news negative control. These controls never update the creator. They reuse the three final dates and do not establish human playability or independent-news generalization.
+
+The default run is fully offline after initial news collection. A separately configured local-model clue editor is optional; it was not used for the default results and has no claimed measured benefit. See docs/OPTIONAL_MODEL.md. It rejects answer leaks and missing source evidence, pins the exact clue pack for the run, and never silently calls a hosted provider.
+
+All current reviewer-facing materials are in English. See docs/WALKTHROUGH.md for the complete walkthrough.

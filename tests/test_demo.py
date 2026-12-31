@@ -27,6 +27,10 @@ class LocalDemoTests(unittest.TestCase):
     def test_only_allowlisted_files_are_served(self):
         status,_=self.request('GET','/.git/config'); self.assertEqual(status,404)
         status,_=self.request('GET','/../README.md'); self.assertEqual(status,404)
+        status,_=self.request('GET','/live.js'); self.assertEqual(status,200)
+        status,body=self.request('GET','/api/events?after=0'); self.assertEqual(status,200)
+        self.assertIn('events',json.loads(body))
+        status,_=self.request('GET','/api/events?after=invalid'); self.assertEqual(status,400)
     def test_cross_origin_and_unverified_jobs_rejected(self):
         status,_=self.request('POST','/api/test'); self.assertEqual(status,403)
         status,_=self.request('POST','/api/test',{'X-Demo-Token':demo.TOKEN,'Origin':'https://unrelated.example'})

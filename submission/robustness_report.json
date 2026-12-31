@@ -1,0 +1,268 @@
+{
+  "protocol": {
+    "seeds": [
+      11,
+      42,
+      99
+    ],
+    "dates": [
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30"
+    ],
+    "creator_frozen": true,
+    "not_used_for_tuning": true,
+    "fresh_unseen_benchmark": false,
+    "seed_check_purpose": "Deterministic search reproducibility; repeated outcomes are not independent games."
+  },
+  "multi_seed": [
+    {
+      "date": "2026-12-28",
+      "seed": 11,
+      "initial": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "trained": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "initial_distance": 0.6666666666666666,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "seed": 42,
+      "initial": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "trained": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "initial_distance": 0.6666666666666666,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "seed": 99,
+      "initial": {
+        "sports_fan": 5,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 4
+      },
+      "trained": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "initial_distance": 0.6666666666666666,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "seed": 11,
+      "initial": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "trained": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "initial_distance": 0.0,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "seed": 42,
+      "initial": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "trained": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "initial_distance": 0.0,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "seed": 99,
+      "initial": {
+        "sports_fan": 5,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 5
+      },
+      "trained": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "initial_distance": 0.0,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-30",
+      "seed": 11,
+      "initial": {
+        "sports_fan": 7,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "trained": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "initial_distance": 0.3333333333333333,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-30",
+      "seed": 42,
+      "initial": {
+        "sports_fan": 7,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "trained": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "initial_distance": 0.3333333333333333,
+      "trained_distance": 0.0
+    },
+    {
+      "date": "2026-12-30",
+      "seed": 99,
+      "initial": {
+        "sports_fan": 7,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "trained": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "initial_distance": 0.3333333333333333,
+      "trained_distance": 0.0
+    }
+  ],
+  "controls": [
+    {
+      "date": "2026-12-28",
+      "control": "independent_bm25",
+      "scores": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "target_distance": 0.0
+    },
+    {
+      "date": "2026-12-28",
+      "control": "headlines_only",
+      "scores": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "target_distance": 1.0
+    },
+    {
+      "date": "2026-12-28",
+      "control": "no_news_negative_control",
+      "scores": {
+        "sports_fan": 0,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 0
+      },
+      "target_distance": 5.0
+    },
+    {
+      "date": "2026-12-29",
+      "control": "independent_bm25",
+      "scores": {
+        "sports_fan": 6,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 5
+      },
+      "target_distance": 0.0
+    },
+    {
+      "date": "2026-12-29",
+      "control": "headlines_only",
+      "scores": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "target_distance": 1.0
+    },
+    {
+      "date": "2026-12-29",
+      "control": "no_news_negative_control",
+      "scores": {
+        "sports_fan": 0,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 0
+      },
+      "target_distance": 5.0
+    },
+    {
+      "date": "2026-12-30",
+      "control": "independent_bm25",
+      "scores": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      },
+      "target_distance": 0.0
+    },
+    {
+      "date": "2026-12-30",
+      "control": "headlines_only",
+      "scores": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 4
+      },
+      "target_distance": 1.0
+    },
+    {
+      "date": "2026-12-30",
+      "control": "no_news_negative_control",
+      "scores": {
+        "sports_fan": 0,
+        "entertainment_fan": 0,
+        "current_affairs_fan": 0
+      },
+      "target_distance": 5.0
+    }
+  ],
+  "mean_initial_distance": 0.3333333333333333,
+  "mean_trained_distance": 0.0,
+  "initial_target_hits": 18,
+  "trained_target_hits": 27,
+  "persona_games_per_creator": 27,
+  "negative_control_all_zero": true,
+  "limitations": [
+    "The BM25 control is another lexical retriever, not a semantic or human player.",
+    "Seeds reuse the same three dates and do not represent independent news samples.",
+    "These dates were used during development; this is a robustness audit, not a new untouched benchmark.",
+    "No claim of improved clue naturalness or human playability is inferred from retrieval scores."
+  ]
+}

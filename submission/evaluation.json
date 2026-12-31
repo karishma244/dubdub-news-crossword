@@ -20,8 +20,8 @@
         "current_affairs_fan": 4
       },
       "trained": {
-        "sports_fan": 5,
-        "entertainment_fan": 6,
+        "sports_fan": 6,
+        "entertainment_fan": 5,
         "current_affairs_fan": 5
       },
       "baseline_distance": 0.6666666666666666,
@@ -35,8 +35,8 @@
         "current_affairs_fan": 5
       },
       "trained": {
-        "sports_fan": 5,
-        "entertainment_fan": 6,
+        "sports_fan": 6,
+        "entertainment_fan": 5,
         "current_affairs_fan": 5
       },
       "baseline_distance": 0.0,
@@ -46,24 +46,24 @@
       "date": "2026-12-30",
       "baseline": {
         "sports_fan": 7,
-        "entertainment_fan": 6,
-        "current_affairs_fan": 7
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
       },
       "trained": {
         "sports_fan": 5,
-        "entertainment_fan": 6,
-        "current_affairs_fan": 5
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
       },
-      "baseline_distance": 0.6666666666666666,
+      "baseline_distance": 0.3333333333333333,
       "trained_distance": 0.0
     }
   ],
-  "baseline_mean_distance": 0.4444444444444444,
+  "baseline_mean_distance": 0.3333333333333333,
   "trained_mean_distance": 0.0,
   "improved_on_held_out": true,
   "trained_target_hits": 9,
   "total_persona_games": 9,
-  "creator_frozen_sha256": "ac56db27c2dae58c67a4e17f1995cb27d2f4f4b0d150fbb2ad802022dd1656fd",
+  "creator_frozen_sha256": "f45f5a2a2f9f814c40d6d077fd53a5de22c38202b6566077aa630699b94a9362",
   "seed": 42,
   "submission_date": "2026-12-31",
   "previous_day_requirement_checked": true,

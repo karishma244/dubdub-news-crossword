@@ -11,6 +11,7 @@ from .grid import build,serialize
 from .news import load_day
 from .player import play_all,RetrievalPlayer
 from .validation import validate
+from .events import public_puzzle
 
 def dump(path,data):
     path=Path(path); path.parent.mkdir(parents=True,exist_ok=True)
@@ -23,25 +24,32 @@ def fingerprint(value):
 def loss(scores):
     return sum(max(5-s,0,s-6) for s in scores.values())/len(scores)
 
-def make_puzzle(day,state,puzzle_id,seed):
+def make_puzzle(day,state,puzzle_id,seed,on_event=None,clue_pack=None):
     started=time.perf_counter(); pool=candidates(day)
+    if clue_pack is not None:
+        from .optional_model import apply_clue_pack
+        pool=apply_clue_pack(pool,day,clue_pack)
+    if on_event: on_event({'type':'building','puzzle_id':puzzle_id,'news_date':day['date'],'candidate_count':len(pool)})
     puzzle,metadata=serialize(build(pool,state,seed=seed),puzzle_id,day['date'])
-    traces=play_all(puzzle,day); validate(puzzle,day)
+    if on_event: on_event({'type':'puzzle_created','puzzle':public_puzzle(puzzle)})
+    traces=play_all(puzzle,day,on_event); validate(puzzle,day)
     scores={p['persona']:p['words_solved'] for p in puzzle['plays']}
     audit={'news_sha256':fingerprint(day),'creator_state_sha256':fingerprint(state.export()),
            'player_version':RetrievalPlayer.VERSION,'candidate_count':len(pool),'words':metadata,
            'traces':traces,'scores':scores,'target_distance':loss(scores),
            'seconds':round(time.perf_counter()-started,3),'seed':seed}
+    if on_event: on_event({'type':'puzzle_completed','puzzle_id':puzzle_id,'scores':scores,'target_distance':loss(scores)})
     return puzzle,audit
 
-def train(dates,cache,out,seed=42):
+def train(dates,cache,out,seed=42,on_event=None,clue_pack=None):
     if len(dates)!=5 or len(set(dates))!=5: raise ValueError('Training requires exactly five different dates')
     if dates!=sorted(dates): raise ValueError('Training dates must be chronological')
     state=CreatorState(); rows=[]; out=Path(out); out.mkdir(parents=True,exist_ok=True)
     for i,news_date in enumerate(dates,1):
         day=load_day(cache,news_date)
         before=copy.deepcopy(state.export())
-        puzzle,audit=make_puzzle(day,state,f'train-{i}',seed)
+        if on_event: on_event({'type':'round_started','phase':'training','round':i,'news_date':news_date})
+        puzzle,audit=make_puzzle(day,state,f'train-{i}',seed,on_event,clue_pack)
         changes=state.update(news_date,puzzle,audit['words'])
         row={'round':i,'news_date':news_date,'words_solved':audit['scores'],'target_distance':audit['target_distance'],
              'creator_update':changes,'state_before_sha256':fingerprint(before),'state_after_sha256':fingerprint(state.export()),
@@ -51,6 +59,7 @@ def train(dates,cache,out,seed=42):
         dump(out/'training'/f'round-{i}.json',puzzle); dump(out/'audit'/f'train-{i}.json',audit)
         dump(out/'checkpoints'/f'round-{i}.json',state.export()); dump(out/'creator_state.json',state.export())
         dump(out/'improvement_log.json',rows)
+        if on_event: on_event({'type':'creator_updated','round':i,'scores':audit['scores'],'update':changes})
         print(f"round {i} {news_date}: {audit['scores']}; distance={audit['target_distance']:.3f}",flush=True)
     lines=['# Improvement log','','Generated from actual plays. Target: 5–6 / 8. Unattempted clues are censored, not labeled incorrect.','',
            '| Round | Date | Sports | Entertainment | Current affairs | Distance to target | Updated feature estimates |',
@@ -61,7 +70,7 @@ def train(dates,cache,out,seed=42):
     (out/'improvement_log.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     return state
 
-def final(dates,cache,out,state,seed=42,submission_date=None):
+def final(dates,cache,out,state,seed=42,submission_date=None,on_event=None,clue_pack=None):
     if len(dates)!=3 or len(set(dates))!=3: raise ValueError('Final run requires three distinct dates')
     if set(dates)&set(state.training_dates): raise ValueError('Final dates overlap training: held-out leakage')
     if state.rounds!=5: raise ValueError('Final creator must have completed five rounds')
@@ -75,8 +84,10 @@ def final(dates,cache,out,state,seed=42,submission_date=None):
     # Paired evaluation: identical held-out news, seed, player, search budget and validator.
     for i,news_date in enumerate(dates,1):
         day=load_day(cache,news_date)
-        puzzle,audit=make_puzzle(day,state,f'final-{i}',seed)
-        original,base_audit=make_puzzle(day,baseline,f'baseline-{i}',seed)
+        if on_event: on_event({'type':'round_started','phase':'frozen final','round':i,'news_date':news_date})
+        puzzle,audit=make_puzzle(day,state,f'final-{i}',seed,on_event,clue_pack)
+        if on_event: on_event({'type':'round_started','phase':'initial-creator control','round':i,'news_date':news_date})
+        original,base_audit=make_puzzle(day,baseline,f'baseline-{i}',seed,on_event,clue_pack)
         dump(out/'final'/f'final-{i}.json',puzzle); dump(out/'audit'/f'final-{i}.json',audit)
         dump(out/'baseline'/f'baseline-{i}.json',original); dump(out/'audit'/f'baseline-{i}.json',base_audit)
         comparisons.append({'date':news_date,'baseline':base_audit['scores'],'trained':audit['scores'],
@@ -96,11 +107,17 @@ def final(dates,cache,out,state,seed=42,submission_date=None):
                             'Digest sections are treated as separate stories; source diversity is limited.']}
     dump(out/'evaluation.json',report)
     (out/'one_page.md').write_text(one_page(report),encoding='utf-8')
+    if on_event: on_event({'type':'run_completed','evaluation':report})
     return report
 
-def one_page(r):
+def one_page(r,robustness=None):
     rows='\n'.join(f"| {x['date']} | {' / '.join(str(x['baseline'][p]) for p in PERSONAS)} | {' / '.join(str(x['trained'][p]) for p in PERSONAS)} |" for x in r['paired_comparison'])
     verdict='improved' if r['improved_on_held_out'] else 'did not improve'
+    extra=''
+    if robustness:
+        independent=[x for x in robustness['controls'] if x['control']=='independent_bm25']
+        hits=sum(5<=v<=6 for x in independent for v in x['scores'].values())
+        extra=f" Offline controls repeat three fixed search seeds on the same dates as a reproducibility check, use a second BM25-style retriever ({hits}/9 target hits), and remove all news (all-zero control: {robustness['negative_control_all_zero']}). Seed repeats are not independent games. Reused dates and lexical controls do not establish human realism."
     return f'''# News Crossword Engine — Karishma Jethwani
 
 **Design.** A creator extracts 3–9 letter answers and sentence-completion clues from dated publisher articles. A bounded beam search places exactly eight unique answers on a connected 9×9 grid, with standard numbering and no accidental adjacent entries. Every word retains its source. A separate referee alone holds solutions.
@@ -109,7 +126,7 @@ def one_page(r):
 
 **Learning.** Following each of five distinct training days, the creator updates Beta success/miss estimates per persona × topic × headline/detail. Unattempted words are censored. Sparse categories borrow observed headline/detail evidence. The next search scores layouts by expected distance from 5.5 solves for each persona, topic coverage, clue quality and crossings. Only gameplay changes these estimates; no prompts, player thresholds or code change between rounds.
 
-**Choices and rejected options.** Python standard library makes runs inspectable, inexpensive and reproducible. Search enforces grid constraints rather than trusting a language model to draw a grid. Bayesian counts are auditable with five rounds; fine-tuning would lack enough data. I rejected answer-aware scoring, changing the player, tuning against final plays, fake dates and manually adjusting round settings. No paid model is required; this is an extractive agent baseline, not an LLM system.
+**Choices and rejected options.** Python standard library makes runs inspectable, inexpensive and reproducible. Search enforces grid constraints. Small feedback counts favour an auditable statistical learner over unmeasured fine-tuning. Answer-aware scoring, player changes, tuning against final plays, fake dates and manual round edits were rejected. The default is an extractive baseline; optional local-model clue editing is separate and unmeasured. Abbreviation-aware segmentation preserves complete source contexts. Live boards display actual engine events and automatic feedback assessments.
 
 **Evidence.** Initial and trained creator use the same held-out dates, seed, player and search budget. Scores below are sports / entertainment / current affairs.
 
@@ -117,7 +134,7 @@ def one_page(r):
 |---|---|---|
 {rows}
 
-Mean distance outside the 5–6 band: **{r['baseline_mean_distance']:.3f} → {r['trained_mean_distance']:.3f}**. The creator **{verdict}** on these held-out days; **{r['trained_target_hits']}/9** trained persona games hit the target. This small comparison is descriptive, not proof of generalization. Exact count changes, guesses, source hashes and checkpoints are machine-written.
+Mean distance outside the 5–6 band: **{r['baseline_mean_distance']:.3f} → {r['trained_mean_distance']:.3f}**. The creator **{verdict}** on these held-out days; **{r['trained_target_hits']}/9** trained persona games hit the target. This small comparison is descriptive, not proof of generalization. Exact count changes, guesses, source hashes and checkpoints are machine-written.{extra}
 
 **What it learned and limitations.** It estimates which topic/exposure combinations are actually accessible to each fixed persona and changes the selected mix. A lexical player remembers exact context better than a human, lacks common knowledge and semantic inference, and cannot reason about paraphrases. Extractive clues can sound mechanical; one main digest publisher limits geographic diversity. An independent fixed semantic player and wider publisher set are the next evaluation, not an unmeasured claim. Final date compliance is {'checked against '+str(r['submission_date']) if r['previous_day_requirement_checked'] else 'NOT certified: supply the actual submission date to the final command'}.
 '''

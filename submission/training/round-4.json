@@ -2,78 +2,22 @@
   "puzzle_id": "train-4",
   "news_date": "2026-12-22",
   "grid": [
-    "##BECAME#",
-    "####H####",
-    "#AMERICAN",
-    "####I#A##",
-    "#HOUSING#",
-    "#A##T#D##",
-    "CLAIM#A##",
-    "#L##A#C##",
-    "##BESSENT"
+    "####H#B##",
+    "#OCTOBER#",
+    "##A#U#L##",
+    "C#M#S#H##",
+    "AMERICAN#",
+    "S#R#N#V##",
+    "E#O#GREAT",
+    "SUN###N##",
+    "#########"
   ],
   "words": [
     {
-      "id": "1A",
-      "direction": "across",
-      "row": 1,
-      "col": 3,
-      "answer": "BECAME",
-      "clue": "The collaboration marks the evolution of a relationship that began in 2022 when “Come Home for Christmas” ____ the signature song for Great American Christmas.",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://musicrow.com/2026/12/matthew-west-to-bring-come-home-for-christmas-to-life-in-new-original-christmas-movie",
-        "published_date": "2026-12-22",
-        "title": "Matthew West To Bring ‘Come Home For Christmas’ To Life In New Original Christmas Movie"
-      }
-    },
-    {
-      "id": "2D",
+      "id": "1D",
       "direction": "down",
       "row": 1,
       "col": 5,
-      "answer": "CHRISTMAS",
-      "clue": "Matthew West To Bring ‘Come Home For ____’ To Life In New Original ____ Movie",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://musicrow.com/2026/12/matthew-west-to-bring-come-home-for-christmas-to-life-in-new-original-christmas-movie",
-        "published_date": "2026-12-22",
-        "title": "Matthew West To Bring ‘Come Home For Christmas’ To Life In New Original Christmas Movie"
-      }
-    },
-    {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
-      "col": 2,
-      "answer": "AMERICAN",
-      "clue": "Norris first Belhaven player named as first-team AP All-____",
-      "topic": "sports",
-      "source": {
-        "url": "https://magnoliatribune.com/2026/12/22/magnolia-mornings-december-22-2026/",
-        "published_date": "2026-12-22",
-        "title": "Magnolia Mornings: December 22, 2026"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 7,
-      "answer": "CANDACE",
-      "clue": "The partnership also includes CandyRock Entertainment, led by ____ Cameron Bure, a longtime friend of West and creative contributor to the Great American Media brand.",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://musicrow.com/2026/12/matthew-west-to-bring-come-home-for-christmas-to-life-in-new-original-christmas-movie",
-        "published_date": "2026-12-22",
-        "title": "Matthew West To Bring ‘Come Home For Christmas’ To Life In New Original Christmas Movie"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 2,
       "answer": "HOUSING",
       "clue": "____ no longer an economic engine?",
       "topic": "current_affairs",
@@ -84,13 +28,55 @@
       }
     },
     {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "BELHAVEN",
+      "clue": "Norris first ____ player named as first-team AP All-American",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/22/magnolia-mornings-december-22-2026/",
+        "published_date": "2026-12-22",
+        "title": "Magnolia Mornings: December 22, 2026"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "OCTOBER",
+      "clue": "Housing starts plunged 7% in November from ____ to an annualized 1.1 million units; single family starts dropped 7% to 786,000.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/22/magnolia-mornings-december-22-2026/",
+        "published_date": "2026-12-22",
+        "title": "Magnolia Mornings: December 22, 2026"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "CAMERON",
+      "clue": "The partnership also includes CandyRock Entertainment, led by Candace ____ Bure, a longtime friend of West and creative contributor to the Great American Media brand.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://musicrow.com/2026/12/matthew-west-to-bring-come-home-for-christmas-to-life-in-new-original-christmas-movie",
+        "published_date": "2026-12-22",
+        "title": "Matthew West To Bring ‘Come Home For Christmas’ To Life In New Original Christmas Movie"
+      }
+    },
+    {
       "id": "5D",
       "direction": "down",
-      "row": 5,
-      "col": 2,
-      "answer": "HALL",
-      "clue": "Norris joins offensive lineman Matt ____ as the only AP All-Americans in Belhaven history.",
-      "topic": "sports",
+      "row": 4,
+      "col": 1,
+      "answer": "CASES",
+      "clue": "Health department urges seasonal vaccinations as flu ____ rise",
+      "topic": "current_affairs",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/22/magnolia-mornings-december-22-2026/",
         "published_date": "2026-12-22",
@@ -100,11 +86,11 @@
     {
       "id": "6A",
       "direction": "across",
-      "row": 7,
+      "row": 5,
       "col": 1,
-      "answer": "CLAIM",
-      "clue": "Eligible iPhone buyers have until Monday to ____ their share of a settlement",
-      "topic": "current_affairs",
+      "answer": "AMERICAN",
+      "clue": "Norris first Belhaven player named as first-team AP All-____",
+      "topic": "sports",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/22/magnolia-mornings-december-22-2026/",
         "published_date": "2026-12-22",
@@ -114,11 +100,25 @@
     {
       "id": "7A",
       "direction": "across",
-      "row": 9,
-      "col": 3,
-      "answer": "BESSENT",
-      "clue": "The Treasury Department has put $2.4 billion into the savings accounts so far, Secretary Scott ____ said Monday.",
-      "topic": "current_affairs",
+      "row": 7,
+      "col": 5,
+      "answer": "GREAT",
+      "clue": "The collaboration marks the evolution of a relationship that began in 2022 when “Come Home for Christmas” became the signature song for ____ American Christmas.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://musicrow.com/2026/12/matthew-west-to-bring-come-home-for-christmas-to-life-in-new-original-christmas-movie",
+        "published_date": "2026-12-22",
+        "title": "Matthew West To Bring ‘Come Home For Christmas’ To Life In New Original Christmas Movie"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SUN",
+      "clue": "The Southern Miss men’s basketball team will play one final non-conference game on Tuesday before turning its full attention to ____ Belt Conference play.",
+      "topic": "sports",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/22/magnolia-mornings-december-22-2026/",
         "published_date": "2026-12-22",
@@ -131,24 +131,24 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5A",
+          "word": "1D",
           "guess": "HOUSING"
         },
         {
-          "word": "5D",
-          "guess": "HALL"
+          "word": "6A",
+          "guess": "AMERICAN"
         },
         {
-          "word": "6A",
-          "guess": "CLAIM"
+          "word": "5D",
+          "guess": "CASES"
         },
         {
           "word": "2D",
-          "guess": "CHRISTMAS"
+          "guess": "BELHAVEN"
         },
         {
-          "word": "3A",
-          "guess": "AMERICAN"
+          "word": "8A",
+          "guess": "SUN"
         },
         {
           "word": "7A",
@@ -159,7 +159,7 @@
           "guess": ""
         },
         {
-          "word": "1A",
+          "word": "3A",
           "guess": ""
         }
       ],
@@ -170,35 +170,35 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5A",
+          "word": "1D",
           "guess": "HOUSING"
         },
         {
-          "word": "4D",
-          "guess": "CANDACE"
-        },
-        {
-          "word": "3A",
-          "guess": "AMERICAN"
-        },
-        {
-          "word": "2D",
-          "guess": "CHRISTMAS"
+          "word": "7A",
+          "guess": "GREAT"
         },
         {
           "word": "6A",
-          "guess": "CLAIM"
-        },
-        {
-          "word": "1A",
-          "guess": "BECAME"
-        },
-        {
-          "word": "7A",
-          "guess": ""
+          "guess": "AMERICAN"
         },
         {
           "word": "5D",
+          "guess": "CASES"
+        },
+        {
+          "word": "2D",
+          "guess": "BELHAVEN"
+        },
+        {
+          "word": "4D",
+          "guess": "CAMERON"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
           "guess": ""
         }
       ],
@@ -209,31 +209,31 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "CHRISTMAS"
-        },
-        {
-          "word": "6A",
-          "guess": "CLAIM"
-        },
-        {
-          "word": "5A",
+          "word": "1D",
           "guess": "HOUSING"
         },
         {
-          "word": "3A",
+          "word": "6A",
           "guess": "AMERICAN"
         },
         {
-          "word": "7A",
-          "guess": "BESSENT"
+          "word": "2D",
+          "guess": "BELHAVEN"
         },
         {
-          "word": "1A",
-          "guess": ""
+          "word": "3A",
+          "guess": "OCTOBER"
         },
         {
           "word": "5D",
+          "guess": "CASES"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
           "guess": ""
         },
         {

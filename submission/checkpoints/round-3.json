@@ -8,11 +8,11 @@
   ],
   "observations": {
     "sports_fan|current_affairs|headline": [
-      5,
+      6,
       0
     ],
     "sports_fan|sports|headline": [
-      5,
+      3,
       0
     ],
     "sports_fan|sports|detail": [
@@ -24,11 +24,11 @@
       3
     ],
     "entertainment_fan|current_affairs|headline": [
-      5,
+      6,
       0
     ],
     "entertainment_fan|sports|headline": [
-      5,
+      3,
       0
     ],
     "entertainment_fan|entertainment|detail": [
@@ -40,23 +40,23 @@
       4
     ],
     "current_affairs_fan|current_affairs|headline": [
-      5,
+      6,
       0
     ],
     "current_affairs_fan|sports|headline": [
-      5,
+      3,
       0
-    ],
-    "current_affairs_fan|entertainment|detail": [
-      0,
-      3
     ],
     "current_affairs_fan|sports|detail": [
       0,
       4
     ],
+    "current_affairs_fan|entertainment|detail": [
+      0,
+      3
+    ],
     "sports_fan|entertainment|headline": [
-      3,
+      4,
       0
     ],
     "sports_fan|current_affairs|detail": [
@@ -64,18 +64,18 @@
       4
     ],
     "entertainment_fan|entertainment|headline": [
-      3,
+      4,
       0
     ],
     "entertainment_fan|current_affairs|detail": [
       0,
       4
     ],
-    "current_affairs_fan|entertainment|headline": [
-      3,
+    "current_affairs_fan|current_affairs|detail": [
+      4,
       0
     ],
-    "current_affairs_fan|current_affairs|detail": [
+    "current_affairs_fan|entertainment|headline": [
       4,
       0
     ]

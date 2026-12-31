@@ -4,6 +4,7 @@ from dataclasses import dataclass
 import math
 import re
 from .creator import content, tokens, PERSONAS
+from .text import split_sentences
 
 LIMITS = {"sports_fan":3,"entertainment_fan":4,"current_affairs_fan":6}
 SPECIALTY = {"sports_fan":"sports","entertainment_fan":"entertainment","current_affairs_fan":"current_affairs"}
@@ -25,12 +26,12 @@ def allowed_news(day, persona):
     return tuple({"headline":a['title'],"text":a['body'] if a['topic']==SPECIALTY[persona] else ""} for a in day['articles'])
 
 class RetrievalPlayer:
-    VERSION = "extractive-context-v1"
+    VERSION = "extractive-context-v2"
     def __init__(self, view):
         self.sentences=[]
         for article in view:
             self.sentences.append(article['headline'])
-            self.sentences.extend(re.split(r'(?<=[.!?])\s+',article['text']))
+            self.sentences.extend(split_sentences(article['text']))
         self.sentences=[s for s in self.sentences if s.strip()]
         self.frequency={}
         for s in self.sentences:
@@ -72,10 +73,14 @@ class Referee:
         if correct: self.known.update(zip(self.cells(slot),guess))
         return correct
 
-def play(puzzle, day, persona):
+def play(puzzle, day, persona, on_event=None, player_factory=RetrievalPlayer):
     if persona not in LIMITS: raise ValueError('Unknown persona')
     referee=Referee(puzzle)
-    player=RetrievalPlayer(allowed_news(day,persona))
+    view=allowed_news(day,persona)
+    player=player_factory(view)
+    if on_event:
+        on_event({'type':'persona_started','persona':persona,'miss_limit':LIMITS[persona],
+                  'full_stories':sum(bool(a['text']) for a in view),'headline_count':len(view)})
     pending=list(public_slots(puzzle)); attempts=[]; streak=solved=0; trace=[]
     while pending and streak<LIMITS[persona]:
         options=[]
@@ -88,10 +93,16 @@ def play(puzzle, day, persona):
         attempts.append({'word':slot.id,'guess':guess})
         trace.append({'word':slot.id,'pattern_before':pattern,'confidence':round(confidence,4),
                       'correct':correct,'miss_streak_after':streak})
-    return {'persona':persona,'attempts':attempts,'gave_up':streak>=LIMITS[persona],'words_solved':solved},trace
+        if on_event:
+            on_event({'type':'attempt','persona':persona,'word':slot.id,'guess':guess,'clue':slot.clue,
+                      'pattern_before':pattern,'confidence':round(confidence,4),'correct':correct,
+                      'miss_streak':streak,'words_solved':solved})
+    result={'persona':persona,'attempts':attempts,'gave_up':streak>=LIMITS[persona],'words_solved':solved}
+    if on_event: on_event({'type':'persona_completed',**result})
+    return result,trace
 
-def play_all(puzzle,day):
+def play_all(puzzle,day,on_event=None,player_factory=RetrievalPlayer):
     traces={}
     for persona in PERSONAS:
-        result,trace=play(puzzle,day,persona); puzzle['plays'].append(result); traces[persona]=trace
+        result,trace=play(puzzle,day,persona,on_event,player_factory); puzzle['plays'].append(result); traces[persona]=trace
     return traces

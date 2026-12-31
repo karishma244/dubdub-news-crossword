@@ -8,13 +8,14 @@ import secrets
 import subprocess
 import sys
 import threading
-from urllib.parse import urlparse
+from urllib.parse import urlparse,parse_qs
 import webbrowser
 
 ROOT=Path(__file__).resolve().parent
 TOKEN=secrets.token_urlsafe(32)
 LOCK=threading.Lock()
 JOB={'running':False,'kind':None,'log':'','exit_code':None}
+EVENT_PATH=ROOT/'.cache/demo-output/events.jsonl'
 
 def read_json(path): return json.loads(path.read_text(encoding='utf-8'))
 
@@ -28,11 +29,13 @@ def launch_job(kind):
     commands={
         'test':[sys.executable,'-m','unittest','discover','-s','tests','-v'],
         'run':[sys.executable,'-u','-m','news_crossword','run','--out','.cache/demo-output',
-               '--submission-date',demo_data()['evaluation']['submission_date']],
+               '--submission-date',demo_data()['evaluation']['submission_date'],'--events',str(EVENT_PATH)],
     }
     if kind not in commands: raise ValueError('Unknown action')
     with LOCK:
         if JOB['running']: return False
+        if kind=='run':
+            EVENT_PATH.parent.mkdir(parents=True,exist_ok=True); EVENT_PATH.write_text('',encoding='utf-8')
         JOB.update(running=True,kind=kind,log='Starting '+kind+'...\n',exit_code=None)
     def worker():
         try:
@@ -64,8 +67,19 @@ class Handler(BaseHTTPRequestHandler):
         if path=='/api/status':
             with LOCK: status=dict(JOB)
             return self.send(status)
+        if path=='/api/events':
+            try: after=max(0,int(parse_qs(urlparse(self.path).query).get('after',['0'])[0]))
+            except (ValueError,TypeError): return self.send({'error':'Invalid event cursor'},400)
+            rows=[]
+            if EVENT_PATH.exists():
+                for line in EVENT_PATH.read_text(encoding='utf-8').splitlines():
+                    try: row=json.loads(line)
+                    except ValueError: continue
+                    if row.get('sequence',0)>after: rows.append(row)
+            return self.send({'events':rows})
         files={'/':('index.html','text/html; charset=utf-8'),'/demo.js':('demo.js','text/javascript; charset=utf-8'),
-               '/demo.css':('demo.css','text/css; charset=utf-8')}
+               '/demo.css':('demo.css','text/css; charset=utf-8'),'/live.js':('live.js','text/javascript; charset=utf-8'),
+               '/live.css':('live.css','text/css; charset=utf-8')}
         if path not in files: return self.send({'error':'Not found'},404)
         name,kind=files[path]; data=(ROOT/'demo'/name).read_bytes()
         if path=='/': data=data.replace(b'__DEMO_TOKEN__',TOKEN.encode())

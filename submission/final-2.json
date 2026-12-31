@@ -2,52 +2,24 @@
   "puzzle_id": "final-2",
   "news_date": "2026-12-29",
   "grid": [
-    "#K#CROSBY",
-    "#I#O#####",
-    "#L#U#ROSE",
-    "#L#N#A###",
+    "###S#B##R",
+    "#R#H#E##O",
+    "DEMOCRATS",
+    "#B#R#L##E",
     "LEFTWICH#",
-    "#R#R#D###",
-    "#STYLES##",
-    "#####R###",
-    "PRICES###"
+    "#L#A#N#A#",
+    "#S#G###R#",
+    "###E###R#",
+    "###SANDY#"
   ],
   "words": [
     {
       "id": "1D",
       "direction": "down",
       "row": 1,
-      "col": 2,
-      "answer": "KILLERS",
-      "clue": "____ guitarist Dave Keuning has had an eventful year.",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://www.thecurrent.org/feature/2026/12/29/music-news-dec-29-harry-styles-surprise-drops-short-film",
-        "published_date": "2026-12-29",
-        "title": "Music News Dec. 29: Harry Styles surprise drops short film"
-      }
-    },
-    {
-      "id": "2A",
-      "direction": "across",
-      "row": 1,
       "col": 4,
-      "answer": "CROSBY",
-      "clue": "1 album in the country belongs to… Bing ____!",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://www.thecurrent.org/feature/2026/12/29/music-news-dec-29-harry-styles-surprise-drops-short-film",
-        "published_date": "2026-12-29",
-        "title": "Music News Dec. 29: Harry Styles surprise drops short film"
-      }
-    },
-    {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 4,
-      "answer": "COUNTRY",
-      "clue": "The Federal Reserve, not China, Russia, or anyone else, is our ____’s biggest and most dangerous enemy,” Trump added.",
+      "answer": "SHORTAGES",
+      "clue": "____ and strong demand pushed businesses that had resisted raising prices to do so, and buyers paid.",
       "topic": "current_affairs",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
@@ -56,10 +28,24 @@
       }
     },
     {
-      "id": "3A",
-      "direction": "across",
-      "row": 3,
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
       "col": 6,
+      "answer": "BERLIN",
+      "clue": "It’s called ____ ____ and was released on his YouTube page last Sunday.",
+      "topic": "entertainment",
+      "source": {
+        "url": "https://www.thecurrent.org/feature/2026/12/29/music-news-dec-29-harry-styles-surprise-drops-short-film",
+        "published_date": "2026-12-29",
+        "title": "Music News Dec. 29: Harry Styles surprise drops short film"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
       "answer": "ROSE",
       "clue": "____ Parade float highlights Mississippi food",
       "topic": "current_affairs",
@@ -70,12 +56,12 @@
       }
     },
     {
-      "id": "3D",
+      "id": "4D",
       "direction": "down",
-      "row": 3,
-      "col": 6,
-      "answer": "RAIDERS",
-      "clue": "The Red ____ rank second nationally in plays greater than 20 yards with 88 total, and their 40 plays of greater than 30 yards is fourth.",
+      "row": 2,
+      "col": 2,
+      "answer": "REBELS",
+      "clue": "The ____’ bench scored 40 points.",
       "topic": "sports",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
@@ -84,7 +70,21 @@
       }
     },
     {
-      "id": "4A",
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "DEMOCRATS",
+      "clue": "House ____ plan war powers resolution after Cuba strikes",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
+        "published_date": "2026-12-29",
+        "title": "Magnolia Mornings: December 29, 2026"
+      }
+    },
+    {
+      "id": "6A",
       "direction": "across",
       "row": 5,
       "col": 1,
@@ -98,12 +98,12 @@
       }
     },
     {
-      "id": "5A",
-      "direction": "across",
-      "row": 7,
-      "col": 2,
-      "answer": "STYLES",
-      "clue": "Music News Dec. 29: Harry ____ surprise drops short film",
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 8,
+      "answer": "HARRY",
+      "clue": "Music News Dec. 29: ____ Styles surprise drops short film",
       "topic": "entertainment",
       "source": {
         "url": "https://www.thecurrent.org/feature/2026/12/29/music-news-dec-29-harry-styles-surprise-drops-short-film",
@@ -112,13 +112,13 @@
       }
     },
     {
-      "id": "6A",
+      "id": "8A",
       "direction": "across",
       "row": 9,
-      "col": 1,
-      "answer": "PRICES",
-      "clue": "____ keep going up and consumers keep paying",
-      "topic": "current_affairs",
+      "col": 4,
+      "answer": "SANDY",
+      "clue": "No. 19 Ole Miss (13-1) defeated Jackson State (2-12) 94-49 inside the ____ and John Black Pavilion on Monday night.",
+      "topic": "sports",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/29/magnolia-mornings-december-29-2026/",
         "published_date": "2026-12-29",
@@ -132,27 +132,27 @@
       "attempts": [
         {
           "word": "5A",
-          "guess": "STYLES"
+          "guess": "DEMOCRATS"
         },
         {
           "word": "3D",
-          "guess": "RAIDERS"
-        },
-        {
-          "word": "6A",
-          "guess": "PRICES"
-        },
-        {
-          "word": "3A",
           "guess": "ROSE"
         },
         {
-          "word": "4A",
+          "word": "4D",
+          "guess": "REBELS"
+        },
+        {
+          "word": "6A",
           "guess": "LEFTWICH"
         },
         {
-          "word": "2A",
-          "guess": ""
+          "word": "7D",
+          "guess": "HARRY"
+        },
+        {
+          "word": "8A",
+          "guess": "SANDY"
         },
         {
           "word": "2D",
@@ -160,45 +160,6 @@
         },
         {
           "word": "1D",
-          "guess": ""
-        }
-      ],
-      "gave_up": true,
-      "words_solved": 5
-    },
-    {
-      "persona": "entertainment_fan",
-      "attempts": [
-        {
-          "word": "4A",
-          "guess": "LEFTWICH"
-        },
-        {
-          "word": "2A",
-          "guess": "CROSBY"
-        },
-        {
-          "word": "1D",
-          "guess": "KILLERS"
-        },
-        {
-          "word": "5A",
-          "guess": "STYLES"
-        },
-        {
-          "word": "6A",
-          "guess": "PRICES"
-        },
-        {
-          "word": "3A",
-          "guess": "ROSE"
-        },
-        {
-          "word": "3D",
-          "guess": ""
-        },
-        {
-          "word": "2D",
           "guess": ""
         }
       ],
@@ -206,38 +167,77 @@
       "words_solved": 6
     },
     {
-      "persona": "current_affairs_fan",
+      "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "STYLES"
-        },
-        {
-          "word": "4A",
+          "word": "6A",
           "guess": "LEFTWICH"
         },
         {
-          "word": "2D",
-          "guess": "COUNTRY"
+          "word": "7D",
+          "guess": "HARRY"
         },
         {
-          "word": "3A",
-          "guess": "ROSE"
-        },
-        {
-          "word": "6A",
-          "guess": "PRICES"
+          "word": "5A",
+          "guess": "DEMOCRATS"
         },
         {
           "word": "3D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "2D",
+          "guess": "BERLIN"
+        },
+        {
+          "word": "8A",
           "guess": ""
         },
         {
-          "word": "2A",
+          "word": "4D",
           "guess": ""
         },
         {
           "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "LEFTWICH"
+        },
+        {
+          "word": "7D",
+          "guess": "HARRY"
+        },
+        {
+          "word": "1D",
+          "guess": "SHORTAGES"
+        },
+        {
+          "word": "5A",
+          "guess": "DEMOCRATS"
+        },
+        {
+          "word": "3D",
+          "guess": "ROSE"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
           "guess": ""
         }
       ],

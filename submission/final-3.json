@@ -2,15 +2,15 @@
   "puzzle_id": "final-3",
   "news_date": "2026-12-30",
   "grid": [
-    "###K#####",
-    "###I##R##",
-    "M#SARDAR#",
-    "I#T###M##",
-    "SHASHWAT#",
-    "S#D###Y##",
-    "#HIGHWAY#",
-    "##U###N##",
-    "##MUMBAI#"
+    "###H#####",
+    "#S#O#MISS",
+    "#H#M###T#",
+    "#AMERICAN",
+    "#S###N#D#",
+    "#HYUNDAI#",
+    "#W###I#U#",
+    "PANAMA#M#",
+    "#T###N###"
   ],
   "words": [
     {
@@ -18,8 +18,8 @@
       "direction": "down",
       "row": 1,
       "col": 4,
-      "answer": "KIA",
-      "clue": "Fitch announces multi-state settlement with Hyundai, ____ manufacturers",
+      "answer": "HOME",
+      "clue": "____ price growth eases slightly",
       "topic": "current_affairs",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
@@ -31,63 +31,7 @@
       "id": "2D",
       "direction": "down",
       "row": 2,
-      "col": 7,
-      "answer": "RAMAYANA",
-      "clue": "Shashwat Sachdev praises Hans Zimmer and A.R. Rahman’s ‘____’ collaboration",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://radioandmusic.com/news-entertainment/shashwat-sachdev-praises-hans-zimmer-and-a-r-rahmans-ramayana-collaboration",
-        "published_date": "2026-12-30",
-        "title": "Shashwat Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration"
-      }
-    },
-    {
-      "id": "3D",
-      "direction": "down",
-      "row": 3,
-      "col": 1,
-      "answer": "MISS",
-      "clue": "Ole ____ takes on USC Thursday in first-ever meeting",
-      "topic": "sports",
-      "source": {
-        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
-        "published_date": "2026-12-30",
-        "title": "Magnolia Mornings: December 30, 2026"
-      }
-    },
-    {
-      "id": "4A",
-      "direction": "across",
-      "row": 3,
-      "col": 3,
-      "answer": "SARDAR",
-      "clue": "He spoke about his composition ‘Vailiyaan De ____’, featuring Jasmine Sandlas, created for the Indian promotional campaign for Marvel’s ‘Avengers: Doomsday’.",
-      "topic": "entertainment",
-      "source": {
-        "url": "https://radioandmusic.com/news-entertainment/shashwat-sachdev-praises-hans-zimmer-and-a-r-rahmans-ramayana-collaboration",
-        "published_date": "2026-12-30",
-        "title": "Shashwat Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration"
-      }
-    },
-    {
-      "id": "4D",
-      "direction": "down",
-      "row": 3,
-      "col": 3,
-      "answer": "STADIUM",
-      "clue": "The game will kick off in Allegiant ____ on Thursday at 2:45 p.m.",
-      "topic": "sports",
-      "source": {
-        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
-        "published_date": "2026-12-30",
-        "title": "Magnolia Mornings: December 30, 2026"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 1,
+      "col": 2,
       "answer": "SHASHWAT",
       "clue": "____ Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration",
       "topic": "entertainment",
@@ -98,12 +42,40 @@
       }
     },
     {
-      "id": "6A",
+      "id": "3A",
       "direction": "across",
-      "row": 7,
+      "row": 2,
+      "col": 6,
+      "answer": "MISS",
+      "clue": "Ole ____ takes on USC Thursday in first-ever meeting",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "STADIUM",
+      "clue": "The game will kick off in Allegiant ____ on Thursday at 2:45 p.m. and air on ESPN.",
+      "topic": "sports",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
       "col": 2,
-      "answer": "HIGHWAY",
-      "clue": "The Mississippi ____ Patrol’s New Year’s holiday enforcement period gets underway at 6 p.m.",
+      "answer": "AMERICAN",
+      "clue": "The strike was the most significant ____ military action against Cuba in more than six decades,” NYT reported.",
       "topic": "current_affairs",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
@@ -112,17 +84,45 @@
       }
     },
     {
-      "id": "7A",
-      "direction": "across",
-      "row": 9,
-      "col": 3,
-      "answer": "MUMBAI",
-      "clue": "____: Indian composer Shashwat Sachdev has praised the musical collaboration between internationally acclaimed composer Hans Zimmer and Indian music maestro A.R.",
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "INDIAN",
+      "clue": "His latest interview highlights the growing presence of ____ composers in international music and film projects.",
       "topic": "entertainment",
       "source": {
         "url": "https://radioandmusic.com/news-entertainment/shashwat-sachdev-praises-hans-zimmer-and-a-r-rahmans-ramayana-collaboration",
         "published_date": "2026-12-30",
         "title": "Shashwat Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "HYUNDAI",
+      "clue": "Fitch announces multi-state settlement with ____, Kia manufacturers",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "PANAMA",
+      "clue": "And other countries like ____ and Denmark, whose territorial integrity has been threatened in the past by President Trump, called for urgent negotiation.",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
       }
     }
   ],
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
+          "word": "7A",
+          "guess": "HYUNDAI"
+        },
+        {
           "word": "4D",
           "guess": "STADIUM"
         },
         {
-          "word": "5A",
+          "word": "2D",
           "guess": "SHASHWAT"
         },
         {
-          "word": "2D",
-          "guess": "RAMAYANA"
-        },
-        {
           "word": "1D",
-          "guess": "KIA"
+          "guess": "HOME"
         },
         {
-          "word": "3D",
+          "word": "3A",
           "guess": "MISS"
         },
         {
-          "word": "7A",
+          "word": "8A",
           "guess": ""
         },
         {
-          "word": "6A",
+          "word": "6D",
           "guess": ""
         },
         {
-          "word": "4A",
+          "word": "5A",
           "guess": ""
         }
       ],
@@ -170,31 +170,70 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "KIA"
+          "word": "7A",
+          "guess": "HYUNDAI"
         },
         {
-          "word": "3D",
-          "guess": "MISS"
-        },
-        {
-          "word": "5A",
-          "guess": "SHASHWAT"
+          "word": "6D",
+          "guess": "INDIAN"
         },
         {
           "word": "2D",
-          "guess": "RAMAYANA"
+          "guess": "SHASHWAT"
         },
         {
-          "word": "4A",
-          "guess": "SARDAR"
+          "word": "1D",
+          "guess": "HOME"
         },
+        {
+          "word": "3A",
+          "guess": "MISS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
         {
           "word": "7A",
-          "guess": "MUMBAI"
+          "guess": "HYUNDAI"
         },
         {
-          "word": "6A",
+          "word": "2D",
+          "guess": "SHASHWAT"
+        },
+        {
+          "word": "5A",
+          "guess": "AMERICAN"
+        },
+        {
+          "word": "1D",
+          "guess": "HOME"
+        },
+        {
+          "word": "3A",
+          "guess": "MISS"
+        },
+        {
+          "word": "8A",
+          "guess": "PANAMA"
+        },
+        {
+          "word": "6D",
           "guess": ""
         },
         {
@@ -204,45 +243,6 @@
       ],
       "gave_up": false,
       "words_solved": 6
-    },
-    {
-      "persona": "current_affairs_fan",
-      "attempts": [
-        {
-          "word": "1D",
-          "guess": "KIA"
-        },
-        {
-          "word": "3D",
-          "guess": "MISS"
-        },
-        {
-          "word": "5A",
-          "guess": "SHASHWAT"
-        },
-        {
-          "word": "2D",
-          "guess": "RAMAYANA"
-        },
-        {
-          "word": "6A",
-          "guess": "HIGHWAY"
-        },
-        {
-          "word": "7A",
-          "guess": ""
-        },
-        {
-          "word": "4D",
-          "guess": ""
-        },
-        {
-          "word": "4A",
-          "guess": ""
-        }
-      ],
-      "gave_up": false,
-      "words_solved": 5
     }
   ]
 }

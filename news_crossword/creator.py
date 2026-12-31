@@ -3,6 +3,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 import re
 from .news import clean
+from .text import split_sentences
 
 PERSONAS = ("sports_fan", "entertainment_fan", "current_affairs_fan")
 STOP = set('the and for that with from this have has had were was are will would could should their there they them than then into over after before been being which when where what while also some more most first last next new said says against through between under about only each both very much just its his her our out not but all any can may who you your one two three four five six seven eight nine ten year years day days time week month today monday tuesday wednesday thursday friday saturday sunday december january report reports according found make made take takes getting gets get set back now yet still since such these those other another many well does did down off onto upon'.split())
@@ -26,7 +27,7 @@ def candidates(day):
     headline_vocab = {t.upper() for a in day["articles"] for t in tokens(a["title"])}
     result = {}; index = {}
     for a in day["articles"]:
-        for text in [a["title"], *re.split(r"(?<=[.!?])\s+", a["body"])]:
+        for text in [a["title"], *split_sentences(a["body"])]:
             text = clean(text)
             if not 5 <= len(text.split()) <= 38: continue
             # Avoid photo captions and quoted attribution fragments.
@@ -85,5 +86,14 @@ class CreatorState:
             if old != values:
                 changes.append({"feature":key,"before":{"success":old[0],"miss":old[1]},
                                 "after":{"success":values[0],"miss":values[1]}})
+        assessments=[]
+        for play in puzzle['plays']:
+            score=play.get('words_solved',sum(a['guess']==words[a['word']]['answer'] for a in play['attempts']))
+            status='too_hard' if score<5 else ('too_easy' if score>6 else 'in_target')
+            action={'too_hard':'Increase predicted accessibility in the next selected mix.',
+                    'too_easy':'Reduce predicted accessibility in the next selected mix.',
+                    'in_target':'Preserve calibrated difficulty while incorporating the new observations.'}[status]
+            assessments.append({'persona':play['persona'],'words_solved':score,'status':status,
+                                'next_selection_goal':action,'unattempted_censored':censored[play['persona']]})
         return {"rule":"Update success estimates from observed guesses only; optimize next grid toward 5.5 per persona.",
-                "changes":changes,"unattempted_censored":censored}
+                "changes":changes,"unattempted_censored":censored,'assessments':assessments}

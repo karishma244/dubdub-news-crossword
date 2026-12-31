@@ -40,5 +40,18 @@ class ShippedEvidenceTests(unittest.TestCase):
         sums=json.loads((ROOT/'submission/SHA256SUMS.json').read_text(encoding='utf-8'))
         for path,expected in sums.items():
             with self.subTest(path=path): self.assertEqual(hashlib.sha256((ROOT/'submission'/path).read_bytes()).hexdigest(),expected)
+    def test_robustness_metrics_and_negative_control(self):
+        path=ROOT/'submission/robustness_report.json'
+        if not path.exists(): self.skipTest('Optional robustness audit is not packaged yet')
+        report=json.loads(path.read_text(encoding='utf-8'))
+        self.assertEqual(report['protocol']['seeds'],[11,42,99])
+        self.assertFalse(report['protocol']['fresh_unseen_benchmark'])
+        self.assertEqual(len(report['multi_seed']),9)
+        for row in report['multi_seed']:
+            self.assertAlmostEqual(row['initial_distance'],loss(row['initial']))
+            self.assertAlmostEqual(row['trained_distance'],loss(row['trained']))
+        hits=sum(5<=value<=6 for row in report['multi_seed'] for value in row['trained'].values())
+        self.assertEqual(hits,report['trained_target_hits'])
+        self.assertTrue(all(v==0 for r in report['controls'] if r['control']=='no_news_negative_control' for v in r['scores'].values()))
 
 if __name__=='__main__': unittest.main()

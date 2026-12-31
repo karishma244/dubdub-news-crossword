@@ -4,23 +4,19 @@ Subject: Crossword Assignment - Karishma Jethwani
 
 Hi Supan,
 
-Thank you for the opportunity. Please find my crossword-engine assignment below.
+Thank you for the opportunity. My crossword-engine assignment is available here:
+https://github.com/karishma244/dubdub-news-crossword
 
-Code and run instructions: https://github.com/karishma244/dubdub-news-crossword
+The creator runs five autonomous feedback rounds, then freezes for three final news days. The fixed, answer-blind retrieval player uses the specified persona access and stopping rules. The local interface shows actual round-by-round boards, guesses and creator updates. The default experiment requires no model API key.
 
-The creator runs five feedback-driven training rounds automatically. A fixed, answer-blind retrieval player plays each puzzle as all three personas. I then freeze the creator and evaluate it on three held-out news dates, with a paired initial-creator baseline.
+In the included paired final evaluation, target-band hits changed from 6/9 to 9/9 persona games, and mean distance outside the 5–6 solve band changed from 0.333 to 0.000. The one-page note describes the design choices and limitations; additional offline controls are included in the repository.
 
-On the included held-out run, target-band hits increased from 5/9 to 9/9 persona games; mean distance outside the 5–6 solve band decreased from 0.444 to 0.000. The one-page note describes the design choices, evidence and limitations, including the use of an extractive player rather than a human or LLM player.
+Attached: final-1.json, final-2.json, final-3.json, improvement_log.json and one_page.pdf. All final files pass the supplied checker.
 
-Attached:
-- final-1.json, final-2.json, final-3.json (each includes all persona attempts)
-- improvement_log.json
-- one_page.pdf
-
-All three final puzzles pass the supplied check_puzzle.py validator. I would be happy to run the agents and walk through the implementation on the call.
+I would be happy to run the agents and walk through the implementation on the call.
 
 Best,
 Karishma Jethwani
 
 ---
-Before sending: send a NEW email from the address used to apply. The included final run uses 28, 29 and 30 December 2026 and fits a 31 December submission. If you submit later, regenerate using news from the day before that actual submission date. If results change, update the metrics in this email from the regenerated evaluation.json. This file is a draft; no email has been sent.
+Draft only; no email has been sent. This run checks the previous-day requirement for 2026-12-31. Before submitting on a later date, regenerate the final news dates and update this summary from the new evaluation. Send a NEW email from the address used to apply.

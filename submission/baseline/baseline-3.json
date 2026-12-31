@@ -2,15 +2,15 @@
   "puzzle_id": "baseline-3",
   "news_date": "2026-12-30",
   "grid": [
-    "M#H######",
-    "I#Y#S#P##",
-    "SOUTHERN#",
-    "S#N#A#I##",
-    "##D#S#C##",
-    "#SACHDEV#",
-    "##I#W###O",
-    "###PATROL",
-    "####T###E"
+    "M###R####",
+    "I#R#A#N##",
+    "SHASHWAT#",
+    "S#M#M#S##",
+    "##A#A#D##",
+    "#HYUNDAI#",
+    "L#A###Q##",
+    "A#N######",
+    "STADIUM##"
   ],
   "words": [
     {
@@ -31,23 +31,23 @@
       "id": "2D",
       "direction": "down",
       "row": 1,
-      "col": 3,
-      "answer": "HYUNDAI",
-      "clue": "Fitch announces multi-state settlement with ____, Kia manufacturers",
-      "topic": "current_affairs",
+      "col": 5,
+      "answer": "RAHMAN",
+      "clue": "Shashwat Sachdev praises Hans Zimmer and A.R. ____’s ‘Ramayana’ collaboration",
+      "topic": "entertainment",
       "source": {
-        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "url": "https://radioandmusic.com/news-entertainment/shashwat-sachdev-praises-hans-zimmer-and-a-r-rahmans-ramayana-collaboration",
         "published_date": "2026-12-30",
-        "title": "Magnolia Mornings: December 30, 2026"
+        "title": "Shashwat Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration"
       }
     },
     {
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 5,
-      "answer": "SHASHWAT",
-      "clue": "____ Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration",
+      "col": 3,
+      "answer": "RAMAYANA",
+      "clue": "Shashwat Sachdev praises Hans Zimmer and A.R. Rahman’s ‘____’ collaboration",
       "topic": "entertainment",
       "source": {
         "url": "https://radioandmusic.com/news-entertainment/shashwat-sachdev-praises-hans-zimmer-and-a-r-rahmans-ramayana-collaboration",
@@ -60,8 +60,8 @@
       "direction": "down",
       "row": 2,
       "col": 7,
-      "answer": "PRICE",
-      "clue": "Home ____ growth eases slightly",
+      "answer": "NASDAQ",
+      "clue": "The ____ had a similar six-year win streak end in 2017.",
       "topic": "current_affairs",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
@@ -74,22 +74,8 @@
       "direction": "across",
       "row": 3,
       "col": 1,
-      "answer": "SOUTHERN",
-      "clue": "____ California finished the regular season as the first team outside of the field in the College Football Playoff.",
-      "topic": "sports",
-      "source": {
-        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
-        "published_date": "2026-12-30",
-        "title": "Magnolia Mornings: December 30, 2026"
-      }
-    },
-    {
-      "id": "6A",
-      "direction": "across",
-      "row": 6,
-      "col": 2,
-      "answer": "SACHDEV",
-      "clue": "Shashwat ____ praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration",
+      "answer": "SHASHWAT",
+      "clue": "____ Sachdev praises Hans Zimmer and A.R. Rahman’s ‘Ramayana’ collaboration",
       "topic": "entertainment",
       "source": {
         "url": "https://radioandmusic.com/news-entertainment/shashwat-sachdev-praises-hans-zimmer-and-a-r-rahmans-ramayana-collaboration",
@@ -98,12 +84,26 @@
       }
     },
     {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "HYUNDAI",
+      "clue": "Fitch announces multi-state settlement with ____, Kia manufacturers",
+      "topic": "current_affairs",
+      "source": {
+        "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
+        "published_date": "2026-12-30",
+        "title": "Magnolia Mornings: December 30, 2026"
+      }
+    },
+    {
       "id": "7D",
       "direction": "down",
       "row": 7,
-      "col": 9,
-      "answer": "OLE",
-      "clue": "____ Miss takes on USC Thursday in first-ever meeting",
+      "col": 1,
+      "answer": "LAS",
+      "clue": "No. 21 Ole Miss football (8-4) is out west preparing to conclude the 2026 season as head coach Pete Golding and the Rebels take on No. 12 USC (9-3) in the ____ Vegas Bowl on December 31.",
       "topic": "sports",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
@@ -114,11 +114,11 @@
     {
       "id": "8A",
       "direction": "across",
-      "row": 8,
-      "col": 4,
-      "answer": "PATROL",
-      "clue": "The Mississippi Highway ____’s New Year’s holiday enforcement period gets underway at 6 p.m.",
-      "topic": "current_affairs",
+      "row": 9,
+      "col": 1,
+      "answer": "STADIUM",
+      "clue": "The game will kick off in Allegiant ____ on Thursday at 2:45 p.m. and air on ESPN.",
+      "topic": "sports",
       "source": {
         "url": "https://magnoliatribune.com/2026/12/30/magnolia-mornings-december-30-2026/",
         "published_date": "2026-12-30",
@@ -131,35 +131,35 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "HYUNDAI"
+          "word": "8A",
+          "guess": "STADIUM"
+        },
+        {
+          "word": "7D",
+          "guess": "LAS"
         },
         {
           "word": "6A",
-          "guess": "SACHDEV"
-        },
-        {
-          "word": "5A",
-          "guess": "SOUTHERN"
-        },
-        {
-          "word": "4D",
-          "guess": "PRICE"
+          "guess": "HYUNDAI"
         },
         {
           "word": "3D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
           "guess": "SHASHWAT"
+        },
+        {
+          "word": "2D",
+          "guess": "RAHMAN"
         },
         {
           "word": "1D",
           "guess": "MISS"
         },
         {
-          "word": "7D",
-          "guess": "OLE"
-        },
-        {
-          "word": "8A",
+          "word": "4D",
           "guess": ""
         }
       ],
@@ -170,79 +170,79 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "2D",
+          "word": "6A",
           "guess": "HYUNDAI"
         },
         {
-          "word": "6A",
-          "guess": "SACHDEV"
-        },
-        {
-          "word": "4D",
-          "guess": "PRICE"
-        },
-        {
           "word": "3D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
           "guess": "SHASHWAT"
         },
         {
-          "word": "7D",
-          "guess": "OLE"
+          "word": "2D",
+          "guess": "RAHMAN"
         },
         {
           "word": "1D",
           "guess": "MISS"
         },
         {
+          "word": "7D",
+          "guess": ""
+        },
+        {
           "word": "8A",
           "guess": ""
         },
         {
-          "word": "5A",
+          "word": "4D",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 6
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
+          "word": "6A",
           "guess": "HYUNDAI"
         },
         {
-          "word": "6A",
-          "guess": "SACHDEV"
-        },
-        {
-          "word": "4D",
-          "guess": "PRICE"
-        },
-        {
           "word": "3D",
+          "guess": "RAMAYANA"
+        },
+        {
+          "word": "5A",
           "guess": "SHASHWAT"
         },
         {
-          "word": "8A",
-          "guess": "PATROL"
+          "word": "4D",
+          "guess": "NASDAQ"
         },
         {
-          "word": "7D",
-          "guess": "OLE"
+          "word": "2D",
+          "guess": "RAHMAN"
         },
         {
           "word": "1D",
           "guess": "MISS"
         },
         {
-          "word": "5A",
+          "word": "7D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
           "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     }
   ]
 }

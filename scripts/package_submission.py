@@ -21,7 +21,10 @@ def package(out='output'):
         shutil.copy2(source,target/source.name); copied.append(source.name)
     for name in ('improvement_log.json','improvement_log.md','evaluation.json','creator_state.json'):
         shutil.copy2(out/name,target/name); copied.append(name)
-    (target/'one_page.md').write_text(one_page(report),encoding='utf-8'); copied.append('one_page.md')
+    for name in ('run_configuration.json','robustness_report.json','robustness_report.md'):
+        if (out/name).exists(): shutil.copy2(out/name,target/name); copied.append(name)
+    robustness=json.loads((out/'robustness_report.json').read_text(encoding='utf-8')) if (out/'robustness_report.json').exists() else None
+    (target/'one_page.md').write_text(one_page(report,robustness),encoding='utf-8'); copied.append('one_page.md')
     for folder in ('training','baseline','checkpoints','audit'):
         dest=target/folder; dest.mkdir(exist_ok=True)
         for source in (out/folder).glob('*.json'): shutil.copy2(source,dest/source.name)
@@ -50,6 +53,12 @@ Attach `final-1.json`, `final-2.json`, `final-3.json`, `improvement_log.json`, a
 `training/`, `baseline/`, `audit/`, `checkpoints/`, and `evaluation.json` provide supporting evidence. `creator_state.json` is the frozen round-5 creator. Raw publisher article text is excluded; collection URLs are in the repository's source manifest. Source evidence in packaged audits is fingerprinted to avoid redistributing article bodies. All puzzle JSON files include actual plays.
 ''',encoding='utf-8')
     archive=ROOT/'dubdub-crossword-Karishma-Jethwani.zip'
+    attachments=ROOT/'submission-attachments-Karishma-Jethwani.zip'
+    required=['final-1.json','final-2.json','final-3.json','improvement_log.json','one_page.pdf']
+    with zipfile.ZipFile(attachments,'w',compression=zipfile.ZIP_DEFLATED) as z:
+        for name in required:
+            if not (target/name).exists(): raise ValueError('Missing required attachment: '+name)
+            z.write(target/name,name)
     with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED) as z:
         for folder in ('news_crossword','scripts','tests','data','assignment','docs','submission','.github','demo'):
             directory=ROOT/folder
@@ -60,5 +69,6 @@ Attach `final-1.json`, `final-2.json`, `final-3.json`, `improvement_log.json`, a
             if (ROOT/name).exists(): z.write(ROOT/name,name)
     print('Validated submission:',', '.join(copied))
     print('Source + deliverables:',archive)
+    print('Five required email attachments:',attachments)
 
 if __name__=='__main__': package(sys.argv[1] if len(sys.argv)>1 else 'output')
